@@ -6,39 +6,43 @@ parent: Diseño curricular e instruccional de Matemáticas
 
 # Apuntes — Diseño curricular e instruccional de Matemáticas
 
-Organizados según el **programa de la asignatura** (nueve bloques).
+Organizados según el **programa dado en clase** (diez temas), que es el que sigue este repositorio.
 
 ## Programa ↔ apuntes
 
-| # | Bloque del programa | Apunte |
-|---|---------------------|--------|
-| **1** | Finalidades educativas de la enseñanza de las Matemáticas | [01-finalidades-ensenanza-matematicas.md](01-finalidades-ensenanza-matematicas.md) |
-| **2** | Evolución curricular (LGE → LOGSE → LOE → LOMCE → LOMLOE) | [02-evolucion-curricular-y-normativa.md](02-evolucion-curricular-y-normativa.md) |
-| **3** | Currículo LOMLOE de Matemáticas (CE, criterios, saberes, orientaciones) | [03-elementos-curriculo-lomloe.md](03-elementos-curriculo-lomloe.md) |
-| **4** | Del diseño curricular a la programación didáctica | [04-programacion-didactica.md](04-programacion-didactica.md) |
-| **5** | Fundamentos epistemológicos y fenomenológicos | [05-fundamentos-epistemologicos-fenomenologicos.md](05-fundamentos-epistemologicos-fenomenologicos.md) |
-| **6** | Transposición didáctica | [06-transposicion-didactica.md](06-transposicion-didactica.md) |
-| **7** | Dificultades y obstáculos de aprendizaje | [07-dificultades-y-obstaculos.md](07-dificultades-y-obstaculos.md) |
-| **8** | Resolución de problemas y aceptación de la tarea | [08-resolucion-de-problemas.md](08-resolucion-de-problemas.md) |
-| **9** | Génesis escolar de los objetos matemáticos | [09-genesis-escolar-objetos-matematicos.md](09-genesis-escolar-objetos-matematicos.md) |
+| # | Tema dado en clase | Apunte |
+|---|--------------------|--------|
+| **1** | Currículo educativo y normativa vigente | [01-curriculo-educativo-y-normativa.md](01-curriculo-educativo-y-normativa.md) |
+| **2** | Finalidades educativas de la enseñanza de las Matemáticas | [02-finalidades-ensenanza-matematicas.md](02-finalidades-ensenanza-matematicas.md) |
+| **3** | Evolución curricular y elementos del currículo LOMLOE | [03-evolucion-y-elementos-curriculo-lomloe.md](03-evolucion-y-elementos-curriculo-lomloe.md) |
+| **4** | La programación didáctica | [04-programacion-didactica.md](04-programacion-didactica.md) |
+| **5** | Competencia matemática y procesos | [05-competencia-matematica-y-procesos.md](05-competencia-matematica-y-procesos.md) |
+| **6** | Resolución de problemas y aceptación de la tarea | [06-resolucion-de-problemas.md](06-resolucion-de-problemas.md) |
+| **7** | Inclusión y atención a la diversidad en el aula de Matemáticas | [07-inclusion-atencion-diversidad.md](07-inclusion-atencion-diversidad.md) |
+| **8** | Evaluación en Matemáticas | [08-evaluacion-en-matematicas.md](08-evaluacion-en-matematicas.md) |
+| **9** | Diferencias entre el quehacer aritmético y el algebraico: dificultades y obstáculos | [09-diferencias-quehacer-aritmetico-algebraico.md](09-diferencias-quehacer-aritmetico-algebraico.md) |
+| **10** | Análisis epistemológico de una propuesta de enseñanza | [10-analisis-epistemologico-propuesta.md](10-analisis-epistemologico-propuesta.md) |
+
+## Diferencias con el programa oficial
+
+El programa oficial de la asignatura consta de **nueve bloques** y se conserva en la guía docente y en el texto del programa oficial disponibles en `../lecturas/`. La secuencia seguida en clase no coincide con ese programa: el orden de los temas es distinto y algunos contenidos se tratan dentro de otros temas. Correspondencia orientativa: bloque oficial 1 → tema 2; 2 → tema 3; 3 → temas 1 y 3; 4 → tema 4; 5 → tema 10; 6 → temas 9 y 10; 7 → tema 9; 8 → tema 6; 9 → tema 10 (desarrollo en `../materiales/genesis-escolar-objetos-matematicos.md`).
+
+**Este repositorio sigue el programa dado en clase**, enumerado arriba, porque es la secuencia utilizada en las sesiones y en las presentaciones. La transposición didáctica y la génesis escolar, que no son temas independientes en clase, se conservan como materiales de apoyo en `../materiales/`.
 
 ## Lectura recomendada
 
-1. Bloques **1 → 3** (finalidades, evolución, LOMLOE)  
-2. Bloque **4** (programación y evaluación)  
-3. Bloques **5 → 9** (didáctica de contenidos y tareas)
+1. Temas **1 → 4** (currículo, finalidades, evolución y programación).
+2. Temas **5 → 8** (competencia, resolución de problemas, inclusión y evaluación).
+3. Temas **9 → 10** (quehacer aritmético/algebraico y análisis epistemológico).
 
-Asimismo, se recomienda profundizar en la Teoría Antropológica de lo Didáctico (Chevallard), centrando el estudio en la transposición didáctica, la noosfera y el análisis de praxeologías. Es necesario contrastar los conceptos de génesis escolar y mirada epistemológica sobre los objetos matemáticos con la bibliografía oficial, así como ampliar el desarrollo de la Teoría de Situaciones Didácticas (Brousseau) y la Educación Matemática Realista (Freudenthal) mediante las lecturas disponibles. Finalmente, se debe verificar la validez de las referencias externas incorporadas (QUASAR, Loucks-Horsley, Amplify, Van Hiele y las prácticas de evaluación formativa) conforme al marco bibliográfico de la asignatura.
+Asimismo, se recomienda profundizar en la Teoría Antropológica de lo Didáctico (Chevallard), centrando el estudio en la transposición didáctica, la noosfera y el análisis de praxeologías, y contrastar la génesis escolar y la mirada epistemológica sobre los objetos matemáticos con la bibliografía disponible.
 
 ## Materiales complementarios
 
-- [materiales/curriculo-lomloe/](../materiales/curriculo-lomloe/) — mapas CE–criterios, sentidos, anexos  
-- [materiales/registros-representacion-duval.md](../materiales/registros-representacion-duval.md) — **registros de representación (Duval)**  
-- [materiales/thinking-classrooms-liljedahl.md](../materiales/thinking-classrooms-liljedahl.md) — **Thinking Classrooms** (Liljedahl), pizarras verticales y checklist CE ↔ problemas  
-- [materiales/plantillas/](../materiales/plantillas/) — PD, UD, rúbrica, génesis de objeto  
-- [materiales/errores-y-obstaculos/](../materiales/errores-y-obstaculos/) — banco de errores  
-- [materiales/banco-problemas/](../materiales/banco-problemas/) — generatrices, problemas ricos, heurísticas  
-- [Situaciones de aprendizaje (PBL)](../../../04-pbl-abp/situaciones-aprendizaje/) — ejemplos LOMLOE listos para aula  
+- [materiales/README.md](../materiales/README.md) — recursos reutilizables de la asignatura
+- [registros de representación (Duval)](../materiales/registros-representacion-duval.md)
+- [thinking classrooms (Liljedahl)](../materiales/thinking-classrooms-liljedahl.md)
+- [Situaciones de aprendizaje (PBL)](../../../04-pbl-abp/situaciones-aprendizaje/) — ejemplos listos para aula
 
 ## README de la asignatura
 
@@ -56,3 +60,27 @@ Ver [../README.md](../README.md).
 - `2026-10-29-curricular-4.txt` contiene una sesión de acción tutorial y orientación (niveles micro/meso/macro, POA, liderazgo) ajena a esta asignatura: no incorporar al canónico de Diseño curricular.
 - Contrastar con la bibliografía oficial las referencias incorporadas desde las transcripciones: QUASAR/Loucks-Horsley, Amplify (antes Desmos), Van Hiele y las cuatro prácticas de evaluación para aprender.
 <!-- CANONICO_FIN: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-pendiente-de-incorporar -->
+
+<!-- CANONICO_INICIO: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-anexo-ideas-clave-para-el-examen -->
+## Sincronizado desde el canónico — Anexo. Ideas clave para el examen
+
+> Fuente: `asignaturas/1erTrimestre/diseno-curricular-e-instruccional-de-matematicas/sinteticos/sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md`
+
+- El currículo es una propuesta de actuación educativa y un plan social de formación, no una lista de contenidos; responde a cuatro preguntas y se concreta en cinco niveles.
+- Las cuatro finalidades de Rico (cultural, social —funcional/instrumental—, formativa y ética) son complementarias y se combinan de forma distinta según la asignatura y la etapa.
+- Cada ley educativa refleja una concepción de las matemáticas: LGE/Matemática Moderna (estructuras, deductivismo, fracaso), LOGSE (constructivismo, resolución de problemas), LOE (competencias básicas), LOMCE (estándares, atomización), LOMLOE (competencias específicas, sentidos, DUA, situaciones de aprendizaje).
+- La competencia matemática procede de NCTM, KOM/Niss y PISA; en LOMLOE se integra en STEM y se concreta en 10 competencias específicas (9 en Bachillerato), evaluadas mediante criterios.
+- La resolución de problemas es competencia y método: hay que distinguir enseñanza *para*, *sobre* y *a través*, con andamiaje, institucionalización y práctica; el *problem posing* y las tareas de suelo bajo/techo alto son herramientas privilegiadas.
+- Los errores de los alumnos revelan significados y contratos didácticos: signos, igual, letras, clausura y control semántico cambian al pasar de aritmética a álgebra; hay que distinguir validez sintáctica y semántica.
+- La distinción entre quehacer aritmético y algebraico (operaciones aisladas frente a programas de cálculo, control semántico frente a sintáctico, técnicas algorítmicas frente a toma de decisiones) explica las dificultades con enteros, fracciones y letras; una misma proposición sobre fracciones puede justificarse sumando a ambos lados o multiplicando en cruz.
+- La socialización de repartos da fracciones intermedias y muestra la densidad del racional; los significados del igual y de los signos (`+`/`-`) y el modelo del giro para los negativos son piezas clave para acompañar el paso del pensamiento aritmético al algebraico.
+- Las letras tienen interpretaciones distintas (generalizada, incógnita, parámetro, variable, indeterminada); el paso al álgebra y al racional es una ruptura epistemológica que exige secuencias atentas a los obstáculos, no cambios «mágicos» de reglas.
+- En la programación: saberes tal cual, criterios concretados, situaciones de aprendizaje solo como criterios de diseño; el referente de la evaluación son los criterios asociados a competencias específicas.
+- Evaluar no es calificar: recoger indicios, diseñar buenas tareas, dar *feedback* con preguntas y evitar la atomización y la ponderación de instrumentos.
+- Incluir no es solo dar más tiempo o letra más grande: es elegir tareas accesibles y extensibles, escuchar la experiencia del alumno, contrastar representaciones y mantener expectativas altas.
+- La actividad matemática se analiza como praxeología: campo de problemas, técnica, tecnología y teoría (praxis y logos); una técnica sin tecnología queda automatizada y sin significado.
+- La razón de ser justifica la introducción de un objeto con sentido (enteros por álgebra, racionales por medida, derivada con varias razones); la transposición didáctica, la noosfera y la vigilancia epistemológica explican la distancia entre saber sabio, saber a enseñar y saber enseñado.
+- El modelo epistemológico de referencia reúne las cuestiones generatrices del objeto; en la negatividad su razón de ser es el cálculo algebraico y su aceptación exigió un álgebra abstracta independiente de la medida.
+
+---
+<!-- CANONICO_FIN: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-anexo-ideas-clave-para-el-examen -->

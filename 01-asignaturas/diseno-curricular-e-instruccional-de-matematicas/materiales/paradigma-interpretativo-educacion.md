@@ -105,7 +105,7 @@ Desde este paradigma interesa:
 - el **análisis de interacciones** en el aula (errores, negociaciones de sentido);
 - estudios de caso sobre una unidad, un grupo o un obstáculo de aprendizaje.
 
-Conecta con la comprensión relacional (Skemp), los registros de representación (Duval) y el estudio de errores y obstáculos, más que con la sola tasa de acierto. Ver [finalidades](../apuntes/01-finalidades-ensenanza-matematicas.md) y materiales de [errores y obstáculos](errores-y-obstaculos/).
+Conecta con la comprensión relacional (Skemp), los registros de representación (Duval) y el estudio de errores y obstáculos, más que con la sola tasa de acierto. Ver [finalidades](../apuntes/02-finalidades-ensenanza-matematicas.md) y materiales de [errores y obstáculos](errores-y-obstaculos/).
 
 ---
 

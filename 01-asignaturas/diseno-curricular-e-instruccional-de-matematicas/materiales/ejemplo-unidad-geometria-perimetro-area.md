@@ -8,7 +8,7 @@
 **Laboratorio Python (sesión 4 o reserva, *después* de conjetura en papel):**  
 [Notebook perímetro–área](../../../05-python-jupyter/matematicas/perimetro-area-rectangulos.ipynb) · [Ficha de actividad](../../../05-python-jupyter/actividades/actividad-perimetro-area-python.md) · [Criterio Python](../../../05-python-jupyter/python-criterio-didactico.md)
 
-**Marcos del repo:** [Exigencia cognitiva](exigencia-cognitiva-disciplina-razonamiento.md) · [Thinking Classrooms](thinking-classrooms-liljedahl.md) · [Duval](registros-representacion-duval.md) · [Bloque 8](../apuntes/08-resolucion-de-problemas.md) · [Problemas ricos](banco-problemas/problemas-ricos.md) · [Plantilla UD](plantillas/unidad-didactica.md) · [Gestión de aula](../../procesos-y-contextos-educativos/materiales/gestion-aula-disrupcion-matematicas.md)
+**Marcos del repo:** [Exigencia cognitiva](exigencia-cognitiva-disciplina-razonamiento.md) · [Thinking Classrooms](thinking-classrooms-liljedahl.md) · [Duval](registros-representacion-duval.md) · [Bloque 8](../apuntes/06-resolucion-de-problemas.md) · [Problemas ricos](banco-problemas/problemas-ricos.md) · [Plantilla UD](plantillas/unidad-didactica.md) · [Gestión de aula](../../procesos-y-contextos-educativos/materiales/gestion-aula-disrupcion-matematicas.md)
 
 ---
 

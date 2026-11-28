@@ -54,4 +54,4 @@ Sistema educativo (historia y estructura)
 - [Plantilla alineación criterio → evidencia](materiales/plantilla-alineacion-criterio-evidencia.md)
 
 **Otras asignaturas**
-- [Elementos LOMLOE de Matemáticas](../diseno-curricular-e-instruccional-de-matematicas/apuntes/03-elementos-curriculo-lomloe.md)
+- [Elementos LOMLOE de Matemáticas](../diseno-curricular-e-instruccional-de-matematicas/apuntes/01-curriculo-educativo-y-normativa.md)

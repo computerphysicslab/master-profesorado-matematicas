@@ -204,7 +204,7 @@ En Aragón el nivel 1 de concreción se fija con los reales decretos de enseñan
 
 **Para el practicum o la programación en un centro aragonés:**
 - Consultar los [temarios de Matemáticas ESO/Bachillerato (Aragón)](../../diseno-curricular-e-instruccional-de-matematicas/materiales/temarios-matematicas-aragon/) del repositorio.
-- Cruzar con [asignaturas ESO/Bachillerato](../../diseno-curricular-e-instruccional-de-matematicas/materiales/asignaturas-eso-bachillerato/) y con [elementos del currículo LOMLOE](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/03-elementos-curriculo-lomloe.md).
+- Cruzar con [asignaturas ESO/Bachillerato](../../diseno-curricular-e-instruccional-de-matematicas/materiales/asignaturas-eso-bachillerato/) y con [elementos del currículo LOMLOE](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/01-curriculo-educativo-y-normativa.md).
 - Verificar siempre el decreto y órdenes vigentes en el BOA / web del Departamento de Educación (actualización 2026).
 
 ---
@@ -238,7 +238,7 @@ Estos debates se conectan con la evolución histórica y los paradigmas analizad
 - [**Desafíos del contexto docente y aplicación LOMLOE (2025–2026)**](../materiales/desafios-contexto-docente-lomloe-2026.md)
 - [Temarios Matemáticas Aragón](../../diseno-curricular-e-instruccional-de-matematicas/materiales/temarios-matematicas-aragon/)
 - [Asignaturas ESO/Bachillerato de Matemáticas](../../diseno-curricular-e-instruccional-de-matematicas/materiales/asignaturas-eso-bachillerato/)
-- [Elementos del currículo LOMLOE](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/03-elementos-curriculo-lomloe.md)
+- [Elementos del currículo LOMLOE](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/01-curriculo-educativo-y-normativa.md)
 
 ### Referencias bibliográficas y normativas (selección)
 - Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE).
@@ -270,4 +270,12 @@ La ESO se organiza en cuatro cursos para alumnado de 12 a 16 años y adopta un m
 El Bachillerato dura dos cursos, con posibilidad de tres y un máximo de cuatro, y se accede con el título de Graduado en ESO o con títulos de FP o de enseñanzas artísticas y deportivas. Las novedades incluyen la sostenibilidad, la madurez afectivo-sexual, la creación de la modalidad General, la flexibilidad para cursar asignaturas en otro centro o a distancia, el refuerzo de la orientación, la titulación por compensación de una materia y una prueba de acceso a la universidad con enfoque competencial. Las modalidades son Ciencias y Tecnología, Humanidades y Ciencias Sociales, Artes, con dos vías, y General. Son materias comunes de primer curso Educación Física, Filosofía, Lengua Castellana y Literatura I y Lengua Extranjera I, y de segundo curso Historia de la Filosofía, Historia de España, Lengua Castellana y Literatura II y Lengua Extranjera II, según el orden ECD/739/2025. La titulación exige superar todas las materias o una sola, con nota media igual o superior a 5, sin perjuicio de la prueba para mayores de 20 años, el Bachillerato para adultos y la convalidación con títulos de FP o de enseñanzas artísticas.
 
 La Formación Profesional capacita para el ejercicio de una profesión, el empleo y la participación social, y se organiza en formación inicial reglada, inserción y formación continua, con grados Básico, Medio, Superior y de especialización. El Ciclo Formativo de Grado Básico está dirigido a alumnado de 15 años que cursa tercero de ESO por propuesta del equipo docente, comprende ámbitos de Comunicación y Ciencias Sociales, Ciencias Aplicadas y Profesional con formación en centros de trabajo, y permite obtener el título técnico básico junto con el de Graduado en ESO. El acceso al grado medio se realiza con el Graduado en ESO, un curso de adaptación o una prueba a partir de los 17 años, y al grado superior con el Bachillerato, el título de Técnico Medio, un curso preparatorio o un título superior. La evaluación se organiza por módulos, con acreditación parcial acumulable, y en Aragón el Decreto 91/2024 regula estos aspectos. Entre las novedades figuran la FP Dual, el reconocimiento de la experiencia laboral, los programas de segundas oportunidades y las adaptaciones para el alumnado con necesidades específicas de apoyo educativo.
+
+**Esquema de repaso — 3. Estructura de las enseñanzas.**
+- **Principios de la LOMLOE:** inclusión y accesibilidad → calidad para todo el alumnado → derechos de la infancia → igualdad → espíritu crítico → transición ecológica → convivencia → aprendizaje permanente → esfuerzo → participación → investigación e innovación.
+- **Sistema:** Infantil (0-2 y 3-5) → Básica obligatoria y gratuita (Primaria, ESO y FP Básico) → Postobligatoria (Bachillerato, FP Media y Superior, enseñanzas artísticas y deportivas) → Superior y enseñanzas para adultos.
+- **ESO (12-16 años):** perfil de salida y ocho competencias clave → proyecto interdisciplinar → ámbitos y desaparición de itinerarios → repetición excepcional → evaluación diagnóstica en 2.º → consejo orientador en 4.º → religión de oferta obligada y elección voluntaria.
+- **Bachillerato:** dos cursos (máximo cuatro) → modalidades Ciencias y Tecnología, Humanidades y Ciencias Sociales, Artes (dos vías) y General → materias comunes → titulación por compensación → prueba de acceso con enfoque competencial.
+- **FP:** Básico, Medio, Superior y especialización → organización por módulos y acreditación parcial acumulable → FP Dual → reconocimiento de la experiencia laboral (Decreto 91/2024 en Aragón).
+- **Regla:** dominar la etapa en la que se va a enseñar; el resto queda como panorama general.
 <!-- CANONICO_FIN: sintetico-canonico-procesos-y-contextos-educativos.md::sec-3 -->

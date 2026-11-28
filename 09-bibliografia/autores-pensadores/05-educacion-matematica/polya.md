@@ -92,4 +92,4 @@ Pólya, G. (1945/1957). *How to solve it: A new aspect of mathematical method*. 
 
 ### Enlaces
 - [Google Scholar — Pólya How to Solve It](https://scholar.google.com/scholar?q=Polya+How+to+Solve+It)
-- Apunte del máster: [Bloque 8 · Resolución de problemas](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/08-resolucion-de-problemas.md)
+- Apunte del máster: [Bloque 8 · Resolución de problemas](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/06-resolucion-de-problemas.md)

@@ -10,7 +10,7 @@ parent: Materiales Procesos
 **Tipo:** ficha de síntesis crítica · **no** es una encuesta propia ni un juicio de valor sobre la ley.
 
 **Marco normativo y pedagógico (ya desarrollado en el repo):**  
-[Evolución curricular y normativa](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/02-evolucion-curricular-y-normativa.md) — ámbitos, «revertir cambios» LOMCE→LOMLOE, trayectorias y dos concepciones de equidad.  
+[Evolución curricular y normativa](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/03-evolucion-y-elementos-curriculo-lomloe.md) — ámbitos, «revertir cambios» LOMCE→LOMLOE, trayectorias y dos concepciones de equidad.  
 [Ficha LOMLOE](leyes-educativas/lomloe-2020.md) · [Línea temporal de leyes](linea-temporal-leyes-educativas.md).
 
 ---
@@ -34,7 +34,7 @@ parent: Materiales Procesos
 - **Itinerarios:** la LOMCE diferenciaba de forma más explícita vías académicas/aplicadas (sobre todo 4.º ESO); la LOMLOE reduce esa separación formal temprana y mantiene opciones y medidas de atención a la diversidad.  
 - **Dos concepciones de equidad:** diferenciación temprana vs. formación común más prolongada. Ninguna garantiza por sí sola mejor calidad.
 
-Desarrollo completo: [§ 3 del apunte de evolución curricular](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/02-evolucion-curricular-y-normativa.md).
+Desarrollo completo: [§ 3 del apunte de evolución curricular](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/03-evolucion-y-elementos-curriculo-lomloe.md).
 
 Especialidades y ámbitos docentes (asignación de materias): [RD 286/2023](https://www.boe.es/eli/es/rd/2023/04/18/286/con).
 
@@ -105,7 +105,7 @@ Base: [RD 243/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-5521) (art. 
 
 ## 7. Conclusión operativa para el Máster
 
-1. Usar el [apunte de evolución curricular](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/02-evolucion-curricular-y-normativa.md) para **norma y debate pedagógico** (ámbitos, trayectorias, estándares).  
+1. Usar el [apunte de evolución curricular](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/03-evolucion-y-elementos-curriculo-lomloe.md) para **norma y debate pedagógico** (ámbitos, trayectorias, estándares).  
 2. Usar **esta ficha** solo para situar **opinión e informes**, con sus límites de muestra y de pregunta.  
 3. No afirmar un «consenso social» a favor o en contra de limitar la especialización temprana: **los datos públicos examinados no lo demuestran**.  
 4. Para TFM o practicum: diseñar preguntas empíricas (medidas de enriquecimiento en el centro, percepción docente local, resultados), no sustituirlas por titulares de encuesta genérica.

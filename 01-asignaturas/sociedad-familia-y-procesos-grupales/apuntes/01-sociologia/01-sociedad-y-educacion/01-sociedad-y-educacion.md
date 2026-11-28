@@ -208,7 +208,16 @@ Los sujetos están condicionados por el contexto (micro y macro) pero son quiene
 
 ### 1.2. Estructura, agencia y reproducción frente a transformación
 
-La **estructura social** es el ordenamiento de las relaciones sociales de una comunidad: no es tangible, se asume como natural y opera como sistema con reglas, mecanismos, procesos, valores y contenidos; es cambiante. De ella derivan cuatro elementos: (1) **interacciones normativas** (modo correcto de hacer las cosas según costumbre, leyes y protocolos); (2) **estructuras de desigualdad** (clases, castas, discriminación económica, racial o de género); (3) **instituciones sociales** (familia, escuela, Estado, economía, religión, medios); (4) **posiciones, roles y relaciones de poder**. Actúa por **constricciones internas** (hábitos) y **externas** (jerarquías de posiciones). La **agencia** es la capacidad de los sujetos de transformar sus condiciones de vida usando los márgenes de maniobra de esas constricciones. Escuela y profesorado son agentes transformadores, junto a familias, alumnado, asociaciones, administraciones, medios y movimientos sociales. El par **reproducción/transformación** resume la tensión: la escuela reproduce normas y desigualdades pero puede generar pensamiento crítico, igualdad de oportunidades, inclusión y compensación.
+<table width="100%" border="0" cellspacing="0" cellpadding="8">
+<tr>
+<td width="70%" valign="top">
+<p>La <b>estructura social</b> es el ordenamiento de las relaciones sociales de una comunidad: no es tangible, se asume como natural y opera como sistema con reglas, mecanismos, procesos, valores y contenidos; es cambiante. De ella derivan cuatro elementos: (1) <b>interacciones normativas</b> (modo correcto de hacer las cosas según costumbre, leyes y protocolos); (2) <b>estructuras de desigualdad</b> (clases, castas, discriminación económica, racial o de género); (3) <b>instituciones sociales</b> (familia, escuela, Estado, economía, religión, medios); (4) <b>posiciones, roles y relaciones de poder</b>. Actúa por <b>constricciones internas</b> (hábitos) y <b>externas</b> (jerarquías de posiciones). La <b>agencia</b> es la capacidad de los sujetos de transformar sus condiciones de vida usando los márgenes de maniobra de esas constricciones. Escuela y profesorado son agentes transformadores, junto a familias, alumnado, asociaciones, administraciones, medios y movimientos sociales. El par <b>reproducción/transformación</b> resume la tensión: la escuela reproduce normas y desigualdades pero puede generar pensamiento crítico, igualdad de oportunidades, inclusión y compensación.</p>
+</td>
+<td width="30%" valign="top" align="right">
+<img src="Poder-opresor.png" alt="Viñeta sobre las relaciones de poder: estructuras económicas, políticas y mediáticas frente a la agencia colectiva que intenta transformarlas" width="260" />
+</td>
+</tr>
+</table>
 
 ### 1.3. El proceso de socialización y sus autores
 

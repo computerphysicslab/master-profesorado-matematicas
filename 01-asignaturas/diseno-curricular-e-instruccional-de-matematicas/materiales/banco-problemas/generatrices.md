@@ -2,7 +2,7 @@
 
 Preguntas o encargos que **motivan** la aparición de un objeto matemático. Sirven como apertura de unidad o de génesis escolar.
 
-**Cómo usarlas:** proyecta o dicta la cuestión → tiempo de ensayo → puesta en común de ideas → *después* institucionaliza el objeto ([bloque 9](../../apuntes/09-genesis-escolar-objetos-matematicos.md)).
+**Cómo usarlas:** proyecta o dicta la cuestión → tiempo de ensayo → puesta en común de ideas → *después* institucionaliza el objeto ([bloque 9](../genesis-escolar-objetos-matematicos.md)).
 
 ---
 

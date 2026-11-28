@@ -83,6 +83,6 @@ Sentido estocástico; análisis de la razonabilidad; comunicación; conexión co
 
 ## 9. Para profundizar en el repo
 
-- [Bloque 5](../../apuntes/05-fundamentos-epistemologicos-fenomenologicos.md) · [Bloque 7](../../apuntes/07-dificultades-y-obstaculos.md)
-- [Bloque 8 — Problemas](../../apuntes/08-resolucion-de-problemas.md)
+- [Bloque 5](../../apuntes/10-analisis-epistemologico-propuesta.md) · [Bloque 7](../../apuntes/09-diferencias-quehacer-aritmetico-algebraico.md)
+- [Bloque 8 — Problemas](../../apuntes/06-resolucion-de-problemas.md)
 - [Plantilla de génesis](../plantillas/genesis-objeto.md) · [Rúbrica](../plantillas/rubrica-competencial.md)

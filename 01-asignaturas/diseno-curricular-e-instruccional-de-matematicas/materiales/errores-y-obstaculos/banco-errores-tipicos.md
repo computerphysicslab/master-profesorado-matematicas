@@ -119,7 +119,7 @@
 
 ## 9. Para profundizar
 
-- [Bloque 7 — Dificultades y obstáculos](../../apuntes/07-dificultades-y-obstaculos.md)
-- [Bloque 5 — Significados y representaciones](../../apuntes/05-fundamentos-epistemologicos-fenomenologicos.md)
-- [Bloque 8 — Resolución de problemas](../../apuntes/08-resolucion-de-problemas.md)
+- [Bloque 7 — Dificultades y obstáculos](../../apuntes/09-diferencias-quehacer-aritmetico-algebraico.md)
+- [Bloque 5 — Significados y representaciones](../../apuntes/10-analisis-epistemologico-propuesta.md)
+- [Bloque 8 — Resolución de problemas](../../apuntes/06-resolucion-de-problemas.md)
 - [Fichas de objetos](../fichas-objetos/)

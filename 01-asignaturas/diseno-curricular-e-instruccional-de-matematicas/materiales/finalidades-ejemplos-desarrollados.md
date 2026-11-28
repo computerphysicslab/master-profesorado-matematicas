@@ -1,6 +1,6 @@
 # Finalidades · Ejemplos desarrollados y aplicación curricular
 
-**Relación:** desarrollo de las secciones 8–12 del apunte [01-finalidades-ensenanza-matematicas.md](../apuntes/01-finalidades-ensenanza-matematicas.md).  
+**Relación:** desarrollo de las secciones 8–12 del apunte [01-finalidades-ensenanza-matematicas.md](../apuntes/02-finalidades-ensenanza-matematicas.md).  
 **Origen:** contenido histórico del apunte (versión completa previa a la modularización).  
 **También:** [Preguntas de repaso y glosario](finalidades-preguntas-y-glosario.md)
 
@@ -111,4 +111,4 @@ Las finalidades se convierten en **objetivos**, **saberes movilizados**, **activ
 
 → [Preguntas de repaso y glosario](finalidades-preguntas-y-glosario.md)
 
-← [Volver al apunte principal](../apuntes/01-finalidades-ensenanza-matematicas.md)
+← [Volver al apunte principal](../apuntes/02-finalidades-ensenanza-matematicas.md)

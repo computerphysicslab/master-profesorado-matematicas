@@ -16,7 +16,7 @@ No se trata de un TFM de “cómo reescribir la ley”, sino de:
 
 Complemento socioemocional: [idea 17 — Matemáticas y salud mental](17-matematicas-y-salud-mental.md) (ansiedad, clima de error, límites del rol docente).
 
-Marco normativo de ámbitos y trayectorias: [02 — Evolución curricular y normativa](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/02-evolucion-curricular-y-normativa.md).
+Marco normativo de ámbitos y trayectorias: [02 — Evolución curricular y normativa](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/03-evolucion-y-elementos-curriculo-lomloe.md).
 
 ---
 
@@ -239,7 +239,7 @@ El TFM traduce cada punto en **decisiones docentes legales bajo LOMLOE**, no sol
 **Excelencia, inclusión y modelo comprensivo**
 - Enkvist, I. — obras y entrevistas sobre escuela comprensiva, «talla única» y prioridad del conocimiento (p. ej. *La educación en peligro*, *Repensar la educación*).
 - Datos de detección y atención al alumnado con altas capacidades (Fundación Adecco, estudios universitarios y asociaciones del ámbito — siempre con nota metodológica).
-- Apunte del repo: [02 — Evolución curricular y normativa](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/02-evolucion-curricular-y-normativa.md) (ámbitos y trayectorias).
+- Apunte del repo: [02 — Evolución curricular y normativa](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/03-evolucion-y-elementos-curriculo-lomloe.md) (ámbitos y trayectorias).
 
 ---
 
@@ -254,7 +254,7 @@ El TFM traduce cada punto en **decisiones docentes legales bajo LOMLOE**, no sol
 | [Idea 17 — Matemáticas y salud mental](17-matematicas-y-salud-mental.md) | Clima de error, ansiedad y límites del rol docente |
 | [Comparativa PISA 2025](../../procesos-y-contextos-educativos/materiales/leyes-educativas/comparativa-pisa-2025-y-sistemas-internacionales.md) | Marco internacional |
 | [Leyes educativas](../../procesos-y-contextos-educativos/materiales/leyes-educativas/) | LOMCE / LOMLOE |
-| [02 — Evolución curricular](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/02-evolucion-curricular-y-normativa.md) | Ámbitos, trayectorias, «revertir cambios» |
+| [02 — Evolución curricular](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/03-evolucion-y-elementos-curriculo-lomloe.md) | Ámbitos, trayectorias, «revertir cambios» |
 | Atlas | Hueco: autonomía docente × matemáticas × evaluación × excelencia inclusiva |
 
 **Nicho en una frase:** estudiar el **éxito matemático posible dentro de la LOMLOE**, midiendo a la vez el **margen pedagógico**, los **límites reales** (norma, jurisprudencia, burocracia) y las **oportunidades de profundización** para el alumnado avanzado.

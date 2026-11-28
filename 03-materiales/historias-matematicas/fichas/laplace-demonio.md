@@ -123,4 +123,4 @@ Sentido estocástico; modelización; comunicar e interpretar; conexiones con la 
 - [Ficha de objeto · Probabilidad](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/materiales/fichas-objetos/probabilidad.md)
 - [Problemas ricos P4, P7](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/materiales/banco-problemas/problemas-ricos.md)
 - [Errores típicos (estocástico)](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/materiales/errores-y-obstaculos/banco-errores-tipicos.md)
-- [Bloque 5 — Fenomenología](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/05-fundamentos-epistemologicos-fenomenologicos.md)
+- [Bloque 5 — Fenomenología](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/10-analisis-epistemologico-propuesta.md)

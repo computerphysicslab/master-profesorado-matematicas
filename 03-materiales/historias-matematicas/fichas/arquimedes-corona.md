@@ -112,5 +112,5 @@ Modelizar; sentido de la medida; proporcionalidad; argumentar a partir de datos;
 ## 9. Material relacionado
 
 - [Eratóstenes — medida y proporción](eratostenes-tierra.md)  
-- [Bloque 5 — Fenomenología / significados](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/05-fundamentos-epistemologicos-fenomenologicos.md)  
+- [Bloque 5 — Fenomenología / significados](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/10-analisis-epistemologico-propuesta.md)  
 - [Catálogo](../indices/catalogo.md)

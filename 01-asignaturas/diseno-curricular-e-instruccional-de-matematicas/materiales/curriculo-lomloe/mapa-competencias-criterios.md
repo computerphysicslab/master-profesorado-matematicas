@@ -114,8 +114,8 @@ Competencia específica
 
 ## 7. Enlaces en el repo
 
-- [Bloque 3 — Elementos del currículo](../../apuntes/03-elementos-curriculo-lomloe.md)
-- [Bloque 8 — Resolución de problemas](../../apuntes/08-resolucion-de-problemas.md)
+- [Bloque 3 — Elementos del currículo](../../apuntes/01-curriculo-educativo-y-normativa.md)
+- [Bloque 8 — Resolución de problemas](../../apuntes/06-resolucion-de-problemas.md)
 - [**Modelización matemática en el aula**](../modelizacion-matematica-aula.md)
 - [Thinking Classrooms · Liljedahl](../thinking-classrooms-liljedahl.md)
 - [Sentidos por curso](sentidos-por-curso.md)

@@ -1,4 +1,4 @@
-# Bloque 2 · Evolución curricular (LGE → LOGSE → LOE → LOMCE → LOMLOE) y normativa
+# Tema 3 · Evolución curricular y elementos del currículo LOMLOE (LGE → LOGSE → LOE → LOMCE → LOMLOE)
 
 **Asignatura:** Diseño curricular e instruccional de Matemáticas  
 **Programa:** evolución curricular y marco normativo
@@ -228,7 +228,7 @@ Análisis y tablas: **[Contenidos eliminados, trasladados y simplificados](../ma
 > **Nota de mantenimiento:** el texto completo histórico del apunte se mantiene en el repositorio local del proyecto; esta versión en `main` prioriza la síntesis operativa y los enlaces a materiales actualizados.
 
 <!-- CANONICO_INICIO: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-3 -->
-## Sincronizado desde el canónico — 3. Evolución histórica de los currículos de Matemáticas
+## Sincronizado desde el canónico — 3. Evolución curricular y elementos del currículo LOMLOE
 
 > Fuente: `asignaturas/1erTrimestre/diseno-curricular-e-instruccional-de-matematicas/sinteticos/sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md`
 

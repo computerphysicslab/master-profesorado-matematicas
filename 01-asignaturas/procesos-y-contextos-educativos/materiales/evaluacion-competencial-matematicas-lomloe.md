@@ -79,7 +79,7 @@ Más detalle: [banco de instrumentos](instrumentos-evaluacion.md).
 |---------|----------|
 | [Apunte Tema 6](../apuntes/06-evaluacion-procesos-ensenanza-aprendizaje.md) | Marco qué / quién / cuándo / cómo |
 | [DUA](dua-diseno-universal-aprendizaje.md) | Varias vías de evidencia del mismo criterio |
-| [Elementos del currículo LOMLOE](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/03-elementos-curriculo-lomloe.md) | Competencias, criterios, saberes |
+| [Elementos del currículo LOMLOE](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/01-curriculo-educativo-y-normativa.md) | Competencias, criterios, saberes |
 | [Programación didáctica](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/04-programacion-didactica.md) | Dónde se fijan instrumentos y criterios de calificación |
 
 ---

@@ -140,7 +140,7 @@ El TFM gana originalidad si se centra en el aula de Matemáticas:
 - Se relaciona con la dimensión ética/pública del apunte de finalidades de la enseñanza de las matemáticas.
 - Puede dialogarse con materiales de evaluación y de programación didáctica (condiciones para que la evaluación competencial sea realmente justa).
 - Encaja en el Atlas de nichos en la intersección: **evaluación × convivencia × justicia escolar × condiciones de enseñanza**.
-- El apunte [02-evolucion-curricular-y-normativa.md](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/02-evolucion-curricular-y-normativa.md) incluye ahora una nota específica sobre la separación evaluación-conducta y enlaza a esta idea.
+- El apunte [02-evolucion-curricular-y-normativa.md](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/03-evolucion-y-elementos-curriculo-lomloe.md) incluye ahora una nota específica sobre la separación evaluación-conducta y enlaza a esta idea.
 
 ---
 

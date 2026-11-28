@@ -2,7 +2,7 @@
 
 Cada ficha incluye enunciado, uso didáctico, estrategias esperables, mediación, errores productivos y orientación a criterios LOMLOE.
 
-**Gestión de sesión (recordatorio):** comprensión → trabajo autónomo/parejas → mediación selectiva → puesta en común de *estrategias* → institucionalización → cierre ([bloque 8](../../apuntes/08-resolucion-de-problemas.md)).
+**Gestión de sesión (recordatorio):** comprensión → trabajo autónomo/parejas → mediación selectiva → puesta en común de *estrategias* → institucionalización → cierre ([bloque 8](../../apuntes/06-resolucion-de-problemas.md)).
 
 ---
 

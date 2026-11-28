@@ -1,6 +1,6 @@
 # Plantilla · Unidad / secuencia didáctica de Matemáticas
 
-**Apunte de apoyo:** [Bloque 4](../../apuntes/04-programacion-didactica.md) · [Bloque 3](../../apuntes/03-elementos-curriculo-lomloe.md)
+**Apunte de apoyo:** [Bloque 4](../../apuntes/04-programacion-didactica.md) · [Bloque 3](../../apuntes/01-curriculo-educativo-y-normativa.md)
 
 ---
 
@@ -52,7 +52,7 @@
 | Representaciones que se usarán | |
 | Obstáculos o errores típicos a anticipar | |
 
-*(Detalle en [bloque 5](../../apuntes/05-fundamentos-epistemologicos-fenomenologicos.md) y [bloque 7](../../apuntes/07-dificultades-y-obstaculos.md).)*
+*(Detalle en [bloque 5](../../apuntes/10-analisis-epistemologico-propuesta.md) y [bloque 7](../../apuntes/09-diferencias-quehacer-aritmetico-algebraico.md).)*
 
 ---
 

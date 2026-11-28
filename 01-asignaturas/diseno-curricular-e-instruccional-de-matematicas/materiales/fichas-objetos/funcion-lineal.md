@@ -91,7 +91,7 @@ Modelización, conexiones entre representaciones, comunicación de la interpreta
 
 ## 9. Para profundizar en el repo
 
-- [Bloque 5](../../apuntes/05-fundamentos-epistemologicos-fenomenologicos.md) · [Bloque 8](../../apuntes/08-resolucion-de-problemas.md)
+- [Bloque 5](../../apuntes/10-analisis-epistemologico-propuesta.md) · [Bloque 8](../../apuntes/06-resolucion-de-problemas.md)
 - [Duval](../registros-representacion-duval.md) · [GeoGebra didáctico](../geogebra-criterio-didactico.md)
 - [Asignaturas ESO/Bachillerato](../asignaturas-eso-bachillerato/)
 - [Plantilla de unidad](../plantillas/unidad-didactica.md) · [Génesis](../plantillas/genesis-objeto.md)

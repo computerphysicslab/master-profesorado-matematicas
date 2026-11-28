@@ -1,6 +1,6 @@
 # Plantilla · Génesis escolar de un objeto matemático
 
-**Apunte de apoyo:** [Bloque 9](../../apuntes/09-genesis-escolar-objetos-matematicos.md) · [Bloque 5](../../apuntes/05-fundamentos-epistemologicos-fenomenologicos.md) · [Bloque 8](../../apuntes/08-resolucion-de-problemas.md)
+**Apunte de apoyo:** [Bloque 9](../genesis-escolar-objetos-matematicos.md) · [Bloque 5](../../apuntes/10-analisis-epistemologico-propuesta.md) · [Bloque 8](../../apuntes/06-resolucion-de-problemas.md)
 
 ---
 

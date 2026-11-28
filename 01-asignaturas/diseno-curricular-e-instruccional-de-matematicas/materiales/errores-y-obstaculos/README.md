@@ -2,7 +2,7 @@
 
 Patrones de error frecuentes en Matemáticas de Secundaria y Bachillerato, con **idea subyacente probable** y **pista de intervención** en el aula.
 
-**No es un diagnóstico clínico:** sirve para anticipar dificultades didácticas y diseñar tareas de confrontación. Detalle teórico en el [bloque 7](../../apuntes/07-dificultades-y-obstaculos.md).
+**No es un diagnóstico clínico:** sirve para anticipar dificultades didácticas y diseñar tareas de confrontación. Detalle teórico en el [bloque 7](../../apuntes/09-diferencias-quehacer-aritmetico-algebraico.md).
 
 | Recurso | Contenido |
 |---------|-----------|

@@ -151,7 +151,7 @@ Despojar la práctica docente de esa confusión —sin renunciar al patrimonio c
 - Han, B.-C. — crítica a la transparencia y a la cuantificación de lo vivencial; lectura lateral para el §4.
 
 ### En el repo
-- [Tema 3 · Elementos del currículo LOMLOE](../apuntes/03-elementos-curriculo-lomloe.md)
+- [Tema 3 · Elementos del currículo LOMLOE](../apuntes/01-curriculo-educativo-y-normativa.md)
 - [Programación didáctica](../apuntes/04-programacion-didactica.md)
 - [Exigencia cognitiva y disciplina](exigencia-cognitiva-disciplina-razonamiento.md)
 

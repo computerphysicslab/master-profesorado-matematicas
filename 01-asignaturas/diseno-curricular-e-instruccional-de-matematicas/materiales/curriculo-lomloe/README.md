@@ -10,4 +10,4 @@ Material de **trabajo didáctico**, no sustituto del texto legal. Las competenci
 | [inclusion-excelencia-diversidad-matematica-lomloe.md](inclusion-excelencia-diversidad-matematica-lomloe.md) | **Debate crítico:** inclusión y excelencia, ventaja lingüística, neuroplasticidad, altas capacidades, esfuerzo |
 
 **Normativa de referencia:** RD 217/2022 (ESO), RD 243/2022 (Bachillerato) + desarrollo autonómico.  
-**Apuntes:** [Bloque 3](../../apuntes/03-elementos-curriculo-lomloe.md) · [Bloque 4](../../apuntes/04-programacion-didactica.md)
+**Apuntes:** [Bloque 3](../../apuntes/01-curriculo-educativo-y-normativa.md) · [Bloque 4](../../apuntes/04-programacion-didactica.md)

@@ -2,7 +2,7 @@
 
 **Asignatura:** Diseño curricular e instruccional de Matemáticas  
 **Competencia LOMLOE central:** CE.1 (interpretar, **modelizar** y resolver) · también CE.2 (analizar soluciones en contexto), CE.6 (conexiones externas), CE.7–8 (representar y comunicar)  
-**Apuntes:** [Bloque 1 — Finalidades](../apuntes/01-finalidades-ensenanza-matematicas.md) · [Bloque 5 — Fenomenología](../apuntes/05-fundamentos-epistemologicos-fenomenologicos.md) · [Bloque 8 — Resolución de problemas](../apuntes/08-resolucion-de-problemas.md)  
+**Apuntes:** [Bloque 1 — Finalidades](../apuntes/02-finalidades-ensenanza-matematicas.md) · [Bloque 5 — Fenomenología](../apuntes/10-analisis-epistemologico-propuesta.md) · [Bloque 8 — Resolución de problemas](../apuntes/06-resolucion-de-problemas.md)  
 **Materiales:** [Problemas ricos](banco-problemas/problemas-ricos.md) · [Duval](registros-representacion-duval.md) · [GeoGebra](geogebra-criterio-didactico.md) · [Mapa CE](curriculo-lomloe/mapa-competencias-criterios.md)
 
 > Modelizar no es «poner un enunciado con nombres propios a un ejercicio». Es **traducir** una situación (extra o intra-matemática) a un modelo, trabajar matemáticamente con él e **interpretar y validar** el resultado en el contexto.
@@ -21,7 +21,7 @@
 **Definición operativa para el aula:**  
 El alumnado construye o elige un modelo matemático (expresión, gráfica, tabla, geometría, probabilidad…) que representa aspectos relevantes de una situación, obtiene conclusiones matemáticas y las **devuelve** al mundo del problema con sentido crítico.
 
-Enlaza con la dimensión **social-instrumental** de las finalidades ([bloque 1](../apuntes/01-finalidades-ensenanza-matematicas.md)) y con la fenomenología ([bloque 5](../apuntes/05-fundamentos-epistemologicos-fenomenologicos.md)).
+Enlaza con la dimensión **social-instrumental** de las finalidades ([bloque 1](../apuntes/02-finalidades-ensenanza-matematicas.md)) y con la fenomenología ([bloque 5](../apuntes/10-analisis-epistemologico-propuesta.md)).
 
 ---
 
@@ -243,7 +243,7 @@ Diseña una actividad de **una sesión** (o dos) de modelización:
 
 ## 14. Enlaces del repo
 
-- [Bloque 8 — Resolución de problemas](../apuntes/08-resolucion-de-problemas.md)  
+- [Bloque 8 — Resolución de problemas](../apuntes/06-resolucion-de-problemas.md)  
 - [Problemas ricos](banco-problemas/problemas-ricos.md) · [Heurísticas](banco-problemas/heuristicas-y-mediacion.md)  
 - [Duval](registros-representacion-duval.md) · [GeoGebra](geogebra-criterio-didactico.md)  
 - [Thinking Classrooms](thinking-classrooms-liljedahl.md)  

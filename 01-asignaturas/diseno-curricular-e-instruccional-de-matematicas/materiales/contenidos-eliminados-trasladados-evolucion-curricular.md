@@ -1,7 +1,7 @@
 # Contenidos de Matemáticas: eliminados, trasladados, simplificados
 
 **Asignatura:** Diseño curricular e instruccional de Matemáticas  
-**Anclaje:** evolución curricular (bloque 2) · [apuntes 03](../apuntes/03-elementos-curriculo-lomloe.md)
+**Anclaje:** evolución curricular (bloque 2) · [apuntes 03](../apuntes/01-curriculo-educativo-y-normativa.md)
 
 > Para afirmar qué “se ha eliminado” hay que **comparar currículos** (BUP/COU, LOGSE, LOE, LOMCE, LOMLOE) y distinguir: **eliminado**, **trasladado de curso**, **convertido en optativo / de modalidad**, **simplificado** o **reformulado** bajo competencias. Este texto orienta el análisis; la fuente normativa vigente es siempre el BOE + desarrollo autonómico actual.
 
@@ -144,6 +144,6 @@ límite → derivada → primitivas → integral definida → áreas
 
 ## Material relacionado
 
-- [03 — Evolución y elementos LOMLOE](../apuntes/03-elementos-curriculo-lomloe.md)  
+- [03 — Evolución y elementos LOMLOE](../apuntes/01-curriculo-educativo-y-normativa.md)  
 - [02 — Finalidades de la enseñanza de las Matemáticas](../apuntes/02-finalidades-ensenanza-matematicas.md)  
 - [Asignaturas ESO/Bachillerato](asignaturas-eso-bachillerato/)  

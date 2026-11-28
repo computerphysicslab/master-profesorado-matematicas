@@ -161,7 +161,7 @@ $$r_{\mathrm{real}}=\frac{1+r_{\mathrm{nominal}}}{1+\pi}-1$$
 | **Evidencias evaluables** | Cálculos y unidades correctos; tablas/gráficos adecuados; distinción datos / interpretación / causalidad; comunicación clara con supuestos y fuentes; límites del indicador. |
 | **Qué concreta STEM4** | Interpretar, representar y comunicar información matemática; detectar conclusiones engañosas. |
 
-**Enlace curricular:** [contextos sociocríticos](ejemplos-contextos-sociocriticos-matematicas.md); dimensión ética de las [finalidades](../apuntes/01-finalidades-ensenanza-matematicas.md).
+**Enlace curricular:** [contextos sociocríticos](ejemplos-contextos-sociocriticos-matematicas.md); dimensión ética de las [finalidades](../apuntes/02-finalidades-ensenanza-matematicas.md).
 
 ---
 
@@ -271,5 +271,5 @@ Al usar datos reales: registrar **fuente, fecha de consulta, periodo y metodolog
 - [Modelización matemática en el aula](modelizacion-matematica-aula.md)
 - [Contextos sociocríticos](ejemplos-contextos-sociocriticos-matematicas.md)
 - [Exigencia cognitiva](exigencia-cognitiva-disciplina-razonamiento.md)
-- [01 — Finalidades de la enseñanza de las Matemáticas](../apuntes/01-finalidades-ensenanza-matematicas.md)
-- [02 — Evolución curricular y normativa](../apuntes/02-evolucion-curricular-y-normativa.md)
+- [01 — Finalidades de la enseñanza de las Matemáticas](../apuntes/02-finalidades-ensenanza-matematicas.md)
+- [02 — Evolución curricular y normativa](../apuntes/03-evolucion-y-elementos-curriculo-lomloe.md)

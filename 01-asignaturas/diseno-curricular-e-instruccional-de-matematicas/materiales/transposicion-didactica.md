@@ -110,7 +110,7 @@ Una transposición cuidada **expone** el choque entre intuición y modelo (p. ej
 
 | Agente | Influencia |
 |--------|------------|
-| **Currículo (LOMLOE, decretos autonómicos)** | Competencias, criterios, saberes; marco preceptivo ([bloque 3](03-elementos-curriculo-lomloe.md)) |
+| **Currículo (LOMLOE, decretos autonómicos)** | Competencias, criterios, saberes; marco preceptivo ([bloque 3](../apuntes/01-curriculo-educativo-y-normativa.md)) |
 | **Libros de texto** | Orden, ejemplos canónicos, tipo de tareas, nivel de formalización |
 | **Exámenes externos / EBAU** | Presión sobre qué se prioriza y cómo se evalúa |
 | **Tradición del departamento** | «Aquí esto se da en octubre»; acuerdos de mínimos |
@@ -128,9 +128,9 @@ El profesor no controla todo el proceso, pero **sí** controla el paso del saber
 | **Formalismo vacío** | Definiciones y reglas sin fenómenos ni interpretación | Anclar en situaciones; pedir significado del resultado |
 | **Contextualización decorativa** | «Problemas» narrativos que no cambian el pensamiento | El contexto debe forzar el uso del objeto |
 | **Algoritmización prematura** | Técnica antes de cualquier sentido | Invertir el orden en al menos una tarea inicial |
-| **Omisión de representaciones** | Solo símbolo o solo dibujo | Planificar conversiones ([bloque 5](05-fundamentos-epistemologicos-fenomenologicos.md)) |
+| **Omisión de representaciones** | Solo símbolo o solo dibujo | Planificar conversiones ([bloque 5](../apuntes/10-analisis-epistemologico-propuesta.md)) |
 | **Evaluación desalineada** | Se enseña a argumentar y se puntúa solo el número | Alinear instrumentos con criterios |
-| **Salto de nivel** | Se asume el saber de un curso superior | Revisar dependencias en la [programación](04-programacion-didactica.md) |
+| **Salto de nivel** | Se asume el saber de un curso superior | Revisar dependencias en la [programación](../apuntes/04-programacion-didactica.md) |
 | **Creencia de transparencia** | «Está claro en la pizarra, luego se ha entendido» | Contrastar con el saber aprendido (preguntas, producciones) |
 
 ---
@@ -219,7 +219,7 @@ Mirando el **saber aprendido**: producciones, errores, capacidad de interpretar 
 Resolvió *una* posible. El docente valida, corrige o completa: ejemplos, orden, énfasis, evaluación.
 
 **6. ¿Qué tiene que ver con las dificultades del alumnado?**  
-Muchos errores nacen de una transposición que omitió un significado o una representación ([bloque 7](07-dificultades-y-obstaculos.md)).
+Muchos errores nacen de una transposición que omitió un significado o una representación ([bloque 7](../apuntes/09-diferencias-quehacer-aritmetico-algebraico.md)).
 
 **7. ¿Es lo mismo que la programación didáctica?**  
 La programación **documenta** decisiones de transposición a escala de curso y unidad; la transposición es el proceso epistemológico-didáctico de fondo.
@@ -282,8 +282,8 @@ Elige un saber del currículo (p. ej. proporcionalidad, Teorema de Pitágoras, s
 ## Material relacionado
 
 - [Programa de la asignatura](../programa.md)
-- [Bloque 5 — Fundamentos epistemológicos y fenomenológicos](05-fundamentos-epistemologicos-fenomenologicos.md)
-- [Bloque 3 — Elementos del currículo LOMLOE](03-elementos-curriculo-lomloe.md)
-- [Bloque 4 — Programación didáctica](04-programacion-didactica.md)
-- [Bloque 7 — Dificultades y obstáculos](07-dificultades-y-obstaculos.md)
-- [Bloque 9 — Génesis escolar de los objetos](09-genesis-escolar-objetos-matematicos.md)
+- [Bloque 5 — Fundamentos epistemológicos y fenomenológicos](../apuntes/10-analisis-epistemologico-propuesta.md)
+- [Bloque 3 — Elementos del currículo LOMLOE](../apuntes/01-curriculo-educativo-y-normativa.md)
+- [Bloque 4 — Programación didáctica](../apuntes/04-programacion-didactica.md)
+- [Bloque 7 — Dificultades y obstáculos](../apuntes/09-diferencias-quehacer-aritmetico-algebraico.md)
+- [Bloque 9 — Génesis escolar de los objetos](genesis-escolar-objetos-matematicos.md)

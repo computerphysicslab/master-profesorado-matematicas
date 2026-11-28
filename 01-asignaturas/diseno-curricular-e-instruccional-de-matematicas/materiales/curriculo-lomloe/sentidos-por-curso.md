@@ -70,5 +70,5 @@ El socioafectivo es **transversal** en todos los cursos. Para ver cómo se manif
 
 - [Mapa competencias–criterios](mapa-competencias-criterios.md)
 - [Anexo saberes socioafectivos](anexo-saberes-socioafectivos-eratostenes.md)
-- [Bloque 3](../../apuntes/03-elementos-curriculo-lomloe.md)
+- [Bloque 3](../../apuntes/01-curriculo-educativo-y-normativa.md)
 - [Bloque 4](../../apuntes/04-programacion-didactica.md)

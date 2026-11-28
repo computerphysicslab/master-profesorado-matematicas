@@ -87,6 +87,6 @@ Modelización de situaciones de cambio, análisis de soluciones, uso de herramie
 
 ## 9. Para profundizar en el repo
 
-- [Bloque 5](../../apuntes/05-fundamentos-epistemologicos-fenomenologicos.md) · [Bloque 6 — Transposición](../../apuntes/06-transposicion-didactica.md)
-- [Bloque 9 — Génesis](../../apuntes/09-genesis-escolar-objetos-matematicos.md)
+- [Bloque 5](../../apuntes/10-analisis-epistemologico-propuesta.md) · [Bloque 6 — Transposición](../transposicion-didactica.md)
+- [Bloque 9 — Génesis](../genesis-escolar-objetos-matematicos.md)
 - [Plantilla de génesis](../plantillas/genesis-objeto.md)

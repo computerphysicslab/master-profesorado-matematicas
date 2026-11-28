@@ -24,6 +24,10 @@ Leyenda: **Operativo** · **Parcial** · **Reserva** · **Vacío**
 
 Tras la llegada de nuevas presentaciones y grabaciones, se han actualizado los sintéticos canónicos de **Psicología del desarrollo y de la educación**, **Diseño curricular e instruccional de Matemáticas** y **Procesos y contextos educativos**, y se ha ejecutado `sincronizar-canonicos-repo.py`: los bloques gestionados de seis archivos de `01-asignaturas/` han pasado a reflejar la nueva redacción. No hay cambios de carpeta ni de taxonomía; el diagnóstico de madurez de la tabla anterior sigue vigente.
 
+## Reajuste del temario de Diseño curricular (28/11/2026)
+
+La carpeta `01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/` pasa de nueve a **diez apuntes**, numerados según el programa dado en clase (el mismo orden que las presentaciones). La transposición didáctica y la génesis escolar, que no son temas independientes en clase, se han movido a `materiales/` conservando todo su contenido. El `README` y el `programa` de la asignatura indican las diferencias con el programa oficial de nueve bloques y hacen constar que el repositorio sigue el programa de clase. El sintético canónico se ha reordenado con esos mismos diez temas y se ha vuelto a sincronizar. La taxonomía general no cambia y el diagnóstico de la tabla anterior sigue vigente.
+
 
 ## Proceso supervisado (oct 2026) — cerrado
 

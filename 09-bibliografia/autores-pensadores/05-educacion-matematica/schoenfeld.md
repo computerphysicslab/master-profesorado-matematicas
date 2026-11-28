@@ -88,4 +88,4 @@ Schoenfeld, A. H. (varios trabajos posteriores sobre metacognición, beliefs y c
 
 ### Enlaces
 - [Google Scholar — Schoenfeld mathematical problem solving](https://scholar.google.com/scholar?q=Schoenfeld+mathematical+problem+solving)
-- Apunte del máster: [Bloque 8 · Resolución de problemas](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/08-resolucion-de-problemas.md)
+- Apunte del máster: [Bloque 8 · Resolución de problemas](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/06-resolucion-de-problemas.md)

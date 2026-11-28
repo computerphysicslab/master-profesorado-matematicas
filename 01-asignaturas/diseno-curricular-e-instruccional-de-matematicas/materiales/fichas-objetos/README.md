@@ -2,7 +2,7 @@
 
 Análisis didáctico breve de objetos nucleares: significados, fenómenos, representaciones, obstáculos y pistas de génesis en el aula.
 
-Complementan los apuntes de los bloques [5](../../apuntes/05-fundamentos-epistemologicos-fenomenologicos.md), [7](../../apuntes/07-dificultades-y-obstaculos.md) y [9](../../apuntes/09-genesis-escolar-objetos-matematicos.md). Para planificar la trayectoria completa usa la [plantilla de génesis](../plantillas/genesis-objeto.md).
+Complementan los apuntes de los bloques [5](../../apuntes/10-analisis-epistemologico-propuesta.md), [7](../../apuntes/09-diferencias-quehacer-aritmetico-algebraico.md) y [9](../genesis-escolar-objetos-matematicos.md). Para planificar la trayectoria completa usa la [plantilla de génesis](../plantillas/genesis-objeto.md).
 
 | Ficha | Cursos orientativos |
 |-------|---------------------|

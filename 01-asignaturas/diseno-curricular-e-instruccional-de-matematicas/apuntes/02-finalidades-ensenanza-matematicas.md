@@ -1,4 +1,4 @@
-# Bloque 1 · Finalidades educativas de la enseñanza de las Matemáticas
+# Tema 2 · Finalidades educativas de la enseñanza de las Matemáticas
 
 **Asignatura:** Diseño curricular e instruccional de Matemáticas  
 **Programa:** finalidades educativas
@@ -153,7 +153,7 @@ Una lectura educativa del [platonismo](../../../09-bibliografia/autores-pensador
 
 ### 7.3. Ámbitos, contextualización y profundidad disciplinar
 
-La LOMLOE permite agrupar materias en **ámbitos** en 1.º–3.º de ESO (véase [02 — Evolución curricular y normativa](02-evolucion-curricular-y-normativa.md)). Para Matemáticas, la pregunta es:
+La LOMLOE permite agrupar materias en **ámbitos** en 1.º–3.º de ESO (véase [02 — Evolución curricular y normativa](03-evolucion-y-elementos-curriculo-lomloe.md)). Para Matemáticas, la pregunta es:
 
 > ¿La integración ayuda a descubrir estructuras generales o deja la disciplina en un plano auxiliar?
 
@@ -209,7 +209,7 @@ Las finalidades de la enseñanza de las matemáticas no se agotan en la utilidad
 
 ## Material relacionado
 
-- [02 — Evolución curricular y normativa](02-evolucion-curricular-y-normativa.md)
+- [02 — Evolución curricular y normativa](03-evolucion-y-elementos-curriculo-lomloe.md)
 - [Concepciones de Ernest y dimensiones de Rico](../materiales/finalidades-concepciones-y-dimensiones.md)
 - [Ejemplos desarrollados y aplicación curricular](../materiales/finalidades-ejemplos-desarrollados.md)
 - [Preguntas de repaso y glosario](../materiales/finalidades-preguntas-y-glosario.md)

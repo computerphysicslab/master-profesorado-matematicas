@@ -1,7 +1,7 @@
-# Bloque 8 · Resolución de problemas y aceptación de la tarea
+# Tema 6 · Resolución de problemas y aceptación de la tarea
 
 **Asignatura:** Diseño curricular e instruccional de Matemáticas  
-**Programa:** [bloque 8](../programa.md)
+**Programa:** [tema 6 del programa seguido en clase](../programa.md)
 
 > En el enfoque de esta asignatura, la resolución de problemas no es solo la fase final de «aplicar lo explicado». Puede ser el **punto de partida** del aprendizaje: el alumno se enfrenta a una situación, moviliza lo que sabe, formula ideas y *después* se formaliza el objeto matemático.
 
@@ -101,12 +101,12 @@ Existen tres enfoques principales para abordar la resolución de problemas en el
 | Explicación → ejemplos → ejercicios | Situación / problema → búsqueda → puesta en común → formalización → consolidación |
 | El objeto llega *antes* de usarlo | El objeto emerge como *herramienta necesaria* |
 
-La segunda secuencia enlaza con la [génesis escolar del objeto](09-genesis-escolar-objetos-matematicos.md) y con el anclaje fenomenológico del [bloque 5](05-fundamentos-epistemologicos-fenomenologicos.md).
+La segunda secuencia enlaza con la [génesis escolar del objeto](../materiales/genesis-escolar-objetos-matematicos.md) y con el anclaje fenomenológico del [bloque 5](10-analisis-epistemologico-propuesta.md).
 
 ### 4.2. Qué gana el aprendizaje
 
 - Motivación de **necesidad** («necesitamos una herramienta para…»).
-- Activación de conocimientos previos (y de errores útiles, [bloque 7](07-dificultades-y-obstaculos.md)).
+- Activación de conocimientos previos (y de errores útiles, [bloque 7](09-diferencias-quehacer-aritmetico-algebraico.md)).
 - Variedad de estrategias visibles en la puesta en común.
 - Mejor encaje con competencias LOMLOE: resolver, modelizar, conjeturar, comunicar, analizar soluciones.
 
@@ -397,23 +397,23 @@ No. Sirven para orientar preguntas de mediación y la revisión final, no como r
 
 - [Tarea: Cambiando áreas, cambiando perímetros](../materiales/banco-problemas/tarea-cambiando-areas-cambiando-perimetros.md)
 - [Recursos NRICH / visualpatterns / MAP](../materiales/banco-problemas/recursos-resolucion-problemas-nrich-visualpatterns-map.md)
-- [Bloque 5 — Epistemología y fenomenología](05-fundamentos-epistemologicos-fenomenologicos.md)
-- [Bloque 7 — Dificultades y obstáculos](07-dificultades-y-obstaculos.md)
-- [Bloque 9 — Génesis escolar de objetos](09-genesis-escolar-objetos-matematicos.md)
+- [Bloque 5 — Epistemología y fenomenología](10-analisis-epistemologico-propuesta.md)
+- [Bloque 7 — Dificultades y obstáculos](09-diferencias-quehacer-aritmetico-algebraico.md)
+- [Bloque 9 — Génesis escolar de objetos](../materiales/genesis-escolar-objetos-matematicos.md)
 - Ideas TFM 26–28 (STEM, origami, juegos) en [ideas-interesantes](../../trabajo-fin-de-master/ideas-interesantes/)
 
 ---
 
 *Última ampliación: integración de demanda cognitiva (Smith y Stein), enfoques de Gaulin, modelos y heurísticas, Thinking Classrooms, problem posing y ciclos de modelización (PISA / Blum-Leiss); ampliación proporcionalidad (Martínez Juste), matices post-thinking, debate Kirschner/Hmelo-Silver y distinción gamificación; enlace a tarea área-perímetro y recursos NRICH/visualpatterns/MAP. Estilo alineado con el resto de bloques de la asignatura.*
 
-<!-- CANONICO_INICIO: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-5 -->
-## Sincronizado desde el canónico — 5. Resolución de problemas como eje pedagógico
+<!-- CANONICO_INICIO: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-6 -->
+## Sincronizado desde el canónico — 6. Resolución de problemas y aceptación de la tarea
 
 > Fuente: `asignaturas/1erTrimestre/diseno-curricular-e-instruccional-de-matematicas/sinteticos/sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md`
 
 La resolución de problemas (RP) es un elemento clave de la competencia matemática y, en el currículum actual, **más que una competencia: un eje pedagógico** alrededor del cual se articula la clase (transcripción de 27 de octubre). La diapositiva `06-enfoques-rp.pdf` distingue tres enfoques, que la transcripción de 20 de octubre llama «la trilogía».
 
-### 5.1. Tres enfoques
+### 6.1. Tres enfoques
 
 1. **Enseñanza PARA resolver problemas.** Objetivo principal: conocer la utilidad. Se enseñan primero los conocimientos y después se aplican en problemas tomados de la realidad o de la ciencia. Secuencia típica del libro de texto: ejercicios de reconocimiento, práctica algorítmica, problemas de aplicación. Ejemplo de la diapositiva: identificar rectángulos, calcular perímetros y áreas, dibujar rectángulos de perímetro 36 cm y comparar áreas, y el reactivo PISA 2003 de los 32 m de valla para el parterre (aciertos: OCDE 20 %, España 12,9 %).
 2. **Enseñanza SOBRE la resolución de problemas.** Enseñanza y práctica de heurísticos y estrategias generales, con reflexión sobre el propio proceso. **Georges Pólya** (matemático húngaro, 1887-1985), *Cómo plantear y resolver problemas* (1945), es el germen del interés actual. La **heurística** estudia reglas y métodos de descubrimiento e invención (Pólya: operaciones mentales que conducen a la resolución; **Lakatos**: reglas metodológicas positivas y negativas que sugieren cómo proceder y qué problemas evitar). Fases: **comprender el problema** (volver a leer, separar partes, definir datos e incógnitas, determinar condiciones), **concebir un plan**, **ejecutar el plan** (usar estrategias, vigilar su adecuación), **revisar la solución** (otras vías, otras soluciones, resumir, buscar generalizaciones). Ejemplos: el puente nocturno con lámpara (tiempos 1, 3, 6, 8 y 12 s; la mejor agrupación da 29 s frente a 32 s de la estrategia ingenua, diapositiva 06), la máquina de refrescos de 1,30 € con monedas de 1 €, 50¢, 20¢ y 10¢ (16 formas, con tabla y diagrama de árbol; preguntas de revisión: «¿y si no llevo monedas de 20¢?», «¿y si admite monedas de 5¢?», «¿hay precios que no se puedan pagar?») y la diagonal del rectángulo sobre trama cuadrada (regularidades, conjeturas, excepciones, casos límite, demostración y crítica de la demostración).
@@ -421,19 +421,19 @@ La resolución de problemas (RP) es un elemento clave de la competencia matemát
 
    La tarea «dibuja un cuadrado de área 20 en trama cuadrada» se reutiliza como iniciación *a través* del **teorema de Pitágoras**: al inclinar los lados se generalizan áreas calculadas por descomposición, y `√20 = 2√5` da sentido a extraer factores de un radical. La misma tarea sirve de puente entre la evaluación inicial y la construcción del teorema (`2026-10-29-curricular-3.txt`; `2026-11-03-curriculuar-1.txt`).
 
-### 5.2. Matización teórica y metodologías afines
+### 6.2. Matización teórica y metodologías afines
 
 Las diapositivas y la transcripción de 20 de octubre confrontan el artículo de **Kirschner, Sweller y Clark (2006)**, «¿Por qué la guía mínima durante la instrucción no funciona?», con la respuesta de **Hmelo-Silver, Duncan y Chinn (2007)** en *Educational Psychologist*: los primeros critican el descubrimiento sin andamiaje; los segundos responden que las secuencias de RP y aprendizaje por indagación sí incluyen andamiaje. El profesor insiste en que «a través» no es «descubrir sin más» y en que conviene elegir bien los primeros problemas de curso (empezar por probabilidad, tirando dados, o por actividades de NRICH / Shell Center para revisar idea de número natural y sistema decimal posicional) para vencer la resistencia del alumnado acostumbrado a rutinas; ese cambio de cultura de aula puede llevar «un mes o dos».
 
 Se distinguen también RP de metodologías vecinas: **gamificación ≠ RP**, y **aprendizaje basado en juegos ≠ gamificación** (la gamificación suele aplicarse a lo aburrido; las matemáticas ya tienen componente lúdico). El **Thinking Classroom** de **Liljedahl (2021)** —pizarras verticales, grupos, rotación de roles, reflexión individual posterior en el cuaderno— se presenta como una forma de organizar la clase coherente con RP, no como la esencia del enfoque. Se citan los grupos de Telegram «Aulas para Pensar» y las CEMA de la SAPM (Sociedad Aragonesa de Profesores de Matemáticas), que organiza también las Olimpiadas.
 
-### 5.3. Invención de problemas (Problem Posing)
+### 6.3. Invención de problemas (Problem Posing)
 
 Según **Arce et al. (2019)** (diapositiva 06), tiene un doble propósito: hacer frente al uso de conocimiento matemático fuera del contexto escolar (en la vida real la mayoría de los problemas los formula quien los resuelve) y aproximarse a la tarea disciplinar de explorar, conjeturar y formular problemas significativos. Ventajas: oportunidades de aprendizaje, desarrollo de habilidades de RP, creatividad y comprensión lectora, mejora de aspectos afectivos (más motivación, menos ansiedad) e información para el docente sobre los procesos del estudiante. Según su momento: **anteriores** a la resolución (el profesor da información, dibujo o gráfico), **durante** (modificar variables, reformular, formular problemas más sencillos como heurístico) y **al finalizar** (generalizar, explorar otros contextos, preguntas del tipo «¿qué pasaría si no se cumpliera esta condición?» — cuarta fase de Pólya). Ejemplos: la valla publicitaria (obrero experto 4 días, aprendiz 6 días); optimización de funciones y continuidad; enteros en contextos de alturas de pisos, temperaturas y años a. C./d. C. (`6-(-3)`, `10-(-8)`, `20-(-10)`, `2-5+3`); fracciones con niveles crecientes de concreción (operación → datos `1/2` y `1/3` → significado como cantidades de magnitud → magnitud volumen → unidad litros → contexto con Daniel y Fernando); y traducción de representaciones desde un gráfico de botas.
 
 La transcripción de 5 de noviembre matiza que dar demasiada libertad («un problema que se resuelva con sistemas de ecuaciones») permite copiar un problema del libro; **atornillar** más («un problema que se resuelva con *este* sistema que te doy») obliga a pensar, y hay que pedir un contexto que interese al estudiante (incluso Minecraft).
 
-### 5.4. Cobertura del currículo, profundidad conceptual y fluidez procedimental
+### 6.4. Cobertura del currículo, profundidad conceptual y fluidez procedimental
 
 La segunda toma del 27 de octubre (`2026-10-27-Curricular-2.txt`) insiste en la tensión entre un currículo muy amplio y la resolución de problemas. Cuando se intenta cubrir todo, la tentación es **atomizar**: enseñar técnicas sueltas y convertir la clase en una sucesión de ejercicios tipo. Es lo que ocurre en **2.º de Bachillerato** cuando todo entra en la EBAU: se hacen muchos ejercicios tipo y, al aparecer un problema de optimización ligeramente distinto, el alumnado se bloquea. Las quejas del profesorado por no llegar a todo son razonables, pero no todos los saberes son igual de fundamentales: hay que identificar los que reaparecen y sostienen aprendizajes posteriores.
 
@@ -442,4 +442,4 @@ El caso de las **integrales** sirve para discutir qué merece la pena enseñar. 
 La **racionalización** con raíces anidadas en 1.º de Bachillerato muestra que muchos errores no vienen de desconocer la suma por diferencia, sino del manejo del **lenguaje algebraico** (factor común, simplificación). La conclusión es que la profundidad conceptual y una dosis suficiente de técnicas valen más que la repetición indiscriminada; quien necesite 200 repeticiones puede recibirlas, pero no se puede medicalizar toda la asignatura por ese caso.
 
 ---
-<!-- CANONICO_FIN: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-5 -->
+<!-- CANONICO_FIN: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-6 -->

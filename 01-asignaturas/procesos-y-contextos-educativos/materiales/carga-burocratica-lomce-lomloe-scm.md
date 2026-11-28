@@ -17,7 +17,7 @@ Informe de síntesis · 14 de octubre de 2026 · Material del repositorio (no su
 - [Termómetro de opinión — LOMLOE e itinerarios](termometro-opinion-lomloe-itinerarios.md)
 - [Política educativa en Aragón](politica-educativa-aragon-estudio-comparado.md)
 - [Evaluación competencial en Matemáticas (LOMLOE)](evaluacion-competencial-matematicas-lomloe.md)
-- [Evolución curricular y normativa](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/02-evolucion-curricular-y-normativa.md)
+- [Evolución curricular y normativa](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/03-evolucion-y-elementos-curriculo-lomloe.md)
 - [07-evaluación](../../../07-evaluacion/) · [Situaciones de aprendizaje](../../../04-pbl-abp/situaciones-aprendizaje/)
 
 > **Nota de uso.** Las cifras de TALIS, encuestas sindicales y el estudio de casos se citan tal como figuran en el informe de origen. Antes de una publicación formal o un TFM, **verificar título, año y enlace** de cada fuente primaria. El SCM es una **estimación orientativa**, no una medición con diarios de tiempo validados a escala nacional.

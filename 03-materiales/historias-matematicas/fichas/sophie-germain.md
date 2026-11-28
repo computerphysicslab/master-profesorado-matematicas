@@ -107,4 +107,4 @@ Conjeturar y comprobar; sentido numérico; comunicar argumentos; conexiones con 
 
 - [Gauss — suma y rigor histórico](gauss-suma-1-a-100.md) (contemporáneo con quien escribió)  
 - [Catálogo — Fermat, Galois, Noether…](../indices/catalogo.md)  
-- [Bloque 8 — Problemas y conjeturas](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/08-resolucion-de-problemas.md)
+- [Bloque 8 — Problemas y conjeturas](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/06-resolucion-de-problemas.md)

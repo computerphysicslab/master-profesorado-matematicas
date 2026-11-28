@@ -106,7 +106,7 @@ Desde este paradigma, el diseño de actividades tiende a:
 - validar métodos por **efectividad** medida;
 - organizar la enseñanza en secuencias controlables (p. ej. instrucción directa, práctica deliberada con indicadores).
 
-Es coherente con partes de la evaluación competencial cuando se concreta en desempeños observables, pero entra en tensión con finalidades formativas, éticas o culturales que no se agotan en el rendimiento medible. Ver [finalidades de la enseñanza](../apuntes/01-finalidades-ensenanza-matematicas.md) y [exigencia cognitiva](exigencia-cognitiva-disciplina-razonamiento.md).
+Es coherente con partes de la evaluación competencial cuando se concreta en desempeños observables, pero entra en tensión con finalidades formativas, éticas o culturales que no se agotan en el rendimiento medible. Ver [finalidades de la enseñanza](../apuntes/02-finalidades-ensenanza-matematicas.md) y [exigencia cognitiva](exigencia-cognitiva-disciplina-razonamiento.md).
 
 ---
 

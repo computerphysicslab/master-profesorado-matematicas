@@ -1,7 +1,7 @@
 # Finalidades · Preguntas de repaso y glosario
 
 **Relación:** secciones 14 y 15 del desarrollo de finalidades.  
-**Apunte:** [01-finalidades-ensenanza-matematicas.md](../apuntes/01-finalidades-ensenanza-matematicas.md) · **Ejemplos:** [finalidades-ejemplos-desarrollados.md](finalidades-ejemplos-desarrollados.md)
+**Apunte:** [01-finalidades-ensenanza-matematicas.md](../apuntes/02-finalidades-ensenanza-matematicas.md) · **Ejemplos:** [finalidades-ejemplos-desarrollados.md](finalidades-ejemplos-desarrollados.md)
 
 ---
 
@@ -57,4 +57,4 @@
 
 ---
 
-← [Ejemplos desarrollados](finalidades-ejemplos-desarrollados.md) · [Apunte principal](../apuntes/01-finalidades-ensenanza-matematicas.md)
+← [Ejemplos desarrollados](finalidades-ejemplos-desarrollados.md) · [Apunte principal](../apuntes/02-finalidades-ensenanza-matematicas.md)

@@ -171,7 +171,7 @@ Detalle desarrollado: material de tarifas citado arriba.
 |---------|-----|
 | [T-DA-01 Principios de diseño de tareas](01-principios-diseno-tareas.md) | Calidad de cada eslabón |
 | [Programación didáctica](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/04-programacion-didactica.md) | Marco de curso y PD |
-| [Resolución de problemas](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/08-resolucion-de-problemas.md) | Lugar del problema en la secuencia |
+| [Resolución de problemas](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/06-resolucion-de-problemas.md) | Lugar del problema en la secuencia |
 | [Exigencia cognitiva](../../diseno-curricular-e-instruccional-de-matematicas/materiales/exigencia-cognitiva-disciplina-razonamiento.md) | Calibrar demanda |
 | [Banco de problemas](../../diseno-curricular-e-instruccional-de-matematicas/materiales/banco-problemas/) | Generatrices, ricos, heurísticas |
 | [SA / PBL](../../../04-pbl-abp/situaciones-aprendizaje/) | Secuencias largas con producto |

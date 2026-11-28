@@ -26,19 +26,22 @@ Currículo → diseño curricular → programación → diseño instruccional
     → tareas matemáticas → aprendizaje → evaluación
 ```
 
-## Programa (nueve bloques)
+## Programa seguido en clase (diez temas)
 
-| # | Bloque | Apunte |
-|---|--------|--------|
-| 1 | Finalidades educativas de la enseñanza de las Matemáticas | [01-finalidades-ensenanza-matematicas.md](apuntes/01-finalidades-ensenanza-matematicas.md) |
-| 2 | Evolución curricular (LGE → LOGSE → LOE → LOMCE → LOMLOE) | [02-evolucion-curricular-y-normativa.md](apuntes/02-evolucion-curricular-y-normativa.md) |
-| 3 | Currículo LOMLOE de Matemáticas | [03-elementos-curriculo-lomloe.md](apuntes/03-elementos-curriculo-lomloe.md) |
-| 4 | Del diseño curricular a la programación didáctica | [04-programacion-didactica.md](apuntes/04-programacion-didactica.md) |
-| 5 | Fundamentos epistemológicos y fenomenológicos | [05-fundamentos-epistemologicos-fenomenologicos.md](apuntes/05-fundamentos-epistemologicos-fenomenologicos.md) |
-| 6 | Transposición didáctica | [06-transposicion-didactica.md](apuntes/06-transposicion-didactica.md) |
-| 7 | Dificultades y obstáculos de aprendizaje | [07-dificultades-y-obstaculos.md](apuntes/07-dificultades-y-obstaculos.md) |
-| 8 | Resolución de problemas y aceptación de la tarea | [08-resolucion-de-problemas.md](apuntes/08-resolucion-de-problemas.md) |
-| 9 | Génesis escolar de los objetos matemáticos | [09-genesis-escolar-objetos-matematicos.md](apuntes/09-genesis-escolar-objetos-matematicos.md) |
+| # | Tema | Apunte |
+|---|------|--------|
+| 1 | Currículo educativo y normativa vigente | [01](apuntes/01-curriculo-educativo-y-normativa.md) |
+| 2 | Finalidades educativas de la enseñanza de las Matemáticas | [02](apuntes/02-finalidades-ensenanza-matematicas.md) |
+| 3 | Evolución curricular y elementos del currículo LOMLOE | [03](apuntes/03-evolucion-y-elementos-curriculo-lomloe.md) |
+| 4 | La programación didáctica | [04](apuntes/04-programacion-didactica.md) |
+| 5 | Competencia matemática y procesos | [05](apuntes/05-competencia-matematica-y-procesos.md) |
+| 6 | Resolución de problemas y aceptación de la tarea | [06](apuntes/06-resolucion-de-problemas.md) |
+| 7 | Inclusión y atención a la diversidad | [07](apuntes/07-inclusion-atencion-diversidad.md) |
+| 8 | Evaluación en Matemáticas | [08](apuntes/08-evaluacion-en-matematicas.md) |
+| 9 | Diferencias entre el quehacer aritmético y el algebraico | [09](apuntes/09-diferencias-quehacer-aritmetico-algebraico.md) |
+| 10 | Análisis epistemológico de una propuesta de enseñanza | [10](apuntes/10-analisis-epistemologico-propuesta.md) |
+
+> **Programa oficial frente a programa de clase:** el programa oficial consta de nueve bloques en otro orden; las sesiones se dieron siguiendo la secuencia de diez temas indicada arriba. **Este repositorio sigue el programa dado en clase.** La correspondencia detallada está en [apuntes/README.md](apuntes/README.md).
 
 Índice de apuntes: **[apuntes/README.md](apuntes/README.md)**  
 Programa detallado: **[programa.md](programa.md)**

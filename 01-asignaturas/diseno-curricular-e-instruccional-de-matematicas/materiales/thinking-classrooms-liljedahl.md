@@ -149,7 +149,7 @@ Una camiseta cuesta 24 €. Oferta: por cada dos camisetas, pagas 40 €. ¿Qué
 | Marco del máster | Puente con Liljedahl |
 |------------------|----------------------|
 | [Exigencia cognitiva y disciplina](exigencia-cognitiva-disciplina-razonamiento.md) | Marco: rigor sin mecanización; disciplina intelectual |
-| [Resolución de problemas](../apuntes/08-resolucion-de-problemas.md) | Problema como punto de partida; mediación; puesta en común |
+| [Resolución de problemas](../apuntes/06-resolucion-de-problemas.md) | Problema como punto de partida; mediación; puesta en común |
 | Brousseau / situaciones | Devolución: el alumno se responsabiliza de la búsqueda |
 | Evaluación formativa | Evidencias de proceso en vertical |
 | Socioafectivo LOMLOE (CE.9–10) | Perseverancia, error, cooperación |
@@ -167,7 +167,7 @@ Una camiseta cuesta 24 €. Oferta: por cada dos camisetas, pagas 40 €. ¿Qué
 ## 9. Para seguir
 
 - [Exigencia cognitiva, disciplina y razonamiento](exigencia-cognitiva-disciplina-razonamiento.md)  
-- [08 — Resolución de problemas](../apuntes/08-resolucion-de-problemas.md)  
+- [08 — Resolución de problemas](../apuntes/06-resolucion-de-problemas.md)  
 - [Mapa CE–criterios LOMLOE](curriculo-lomloe/mapa-competencias-criterios.md)  
 - [Problemas ricos](banco-problemas/problemas-ricos.md)  
 

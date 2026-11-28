@@ -102,21 +102,23 @@ Consulta siempre [Educaragon – Normativa](https://educa.aragon.es/).
 
 > Fuente: `asignaturas/1erTrimestre/diseno-curricular-e-instruccional-de-matematicas/sinteticos/sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md`
 
-**Diapositivas oficiales (`slides/`, 11 archivos):**
+**Materiales de clase (`slides/`, 13 PDF y 1 imagen):**
 
 1. `01-tema-1-curriculo-clase-23-09.pdf`
 2. `02-por-que-ensenar-matematicas.pdf`
 3. `03-los-curriculos-cambian.pdf`
-4. `05-competencia-matematica.pdf`
-5. `06-enfoques-rp.pdf`
-6. `07-inclusion-3.pdf`
-7. `08-evaluacion-2026-27.pdf`
-8. `[09] Diferencias quehaceres.pdf`
-9. `Diferencias aritmética-álgebra.pdf`
-10. `Práctica 7_24-25.pdf`
-11. `[10] Elementos epistemologicos.pdf`
+4. `tema4-dci.pdf`
+5. `05-competencia-matematica.pdf`
+6. `tema5-dci.pdf`
+7. `06-enfoques-rp.pdf`
+8. `07-inclusion-3.pdf`
+9. `tema7-dci.pdf`
+10. `08-evaluacion-2026-27.pdf`
+11. `[09] Diferencias quehaceres.pdf`
+12. `Diferencias aritmética-álgebra.pdf`
+13. `[10] Elementos epistemologicos.pdf`
 
-**Tarea de clase (`ejercicios/`):** `tareas-clase-tema-10.docx` (fracción formada por la suma de numeradores y denominadores; significados de los signos y de las letras).
+**Material de práctica (`ejercicios/`):** `Práctica 7_24-25.pdf` y `tareas-clase-tema-10.docx` (fracción formada por la suma de numeradores y denominadores; significados de los signos y de las letras).
 
 **Transcripciones de audio (`audios/`, 23 archivos):**
 
@@ -144,7 +146,7 @@ Consulta siempre [Educaragon – Normativa](https://educa.aragon.es/).
 22. `2026-11-26-curricular-1.txt`
 23. `2026-11-26-curricular-2.txt`
 
-`2026-10-27-Curricular-1-RP.txt`, `2026-10-27-Curricular-2.txt` y `2026-10-27-Curricular-3.txt` son tres tomas complementarias de la misma sesión; la segunda se usó sobre todo para el apartado 5.4 y la tercera para DUA tareas de suelo bajo/techo alto. Los audios del 29 de octubre y del 3 y 5 de noviembre aportan las precisiones de evaluación del apartado 8.6. Las dos sesiones del 26 de noviembre sustentan el apartado 6.7 (razón de ser, praxeologías y análisis de propuestas).
+`2026-10-27-Curricular-1-RP.txt`, `2026-10-27-Curricular-2.txt` y `2026-10-27-Curricular-3.txt` son tres tomas complementarias de la misma sesión; la segunda se usó sobre todo para el apartado 6.4 y la tercera para DUA tareas de suelo bajo/techo alto. Los audios del 29 de octubre y del 3 y 5 de noviembre aportan las precisiones de evaluación del apartado 8.6. Las dos sesiones del 26 de noviembre sustentan el apartado 10.1 (razón de ser, praxeologías y análisis de propuestas).
 
 Referencia secundaria consultada solo para confirmar la estructura temática (no usada como fuente de datos): apuntes de los temas 1, 2 y 3 y ampliaciones de `/sinteticos/`.
 <!-- CANONICO_FIN: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-fuentes-utilizadas -->

@@ -89,6 +89,6 @@ Conecta sobre todo con resolución de problemas, representaciones/comunicación,
 
 ## 9. Para profundizar en el repo
 
-- [Bloque 5 — Significados y fenomenología](../../apuntes/05-fundamentos-epistemologicos-fenomenologicos.md)
-- [Bloque 7 — Dificultades](../../apuntes/07-dificultades-y-obstaculos.md)
+- [Bloque 5 — Significados y fenomenología](../../apuntes/10-analisis-epistemologico-propuesta.md)
+- [Bloque 7 — Dificultades](../../apuntes/09-diferencias-quehacer-aritmetico-algebraico.md)
 - [Plantilla de génesis](../plantillas/genesis-objeto.md)

@@ -6,7 +6,7 @@
 
 > La ESO necesita **exigencia intelectual**, pero no debe confundir exigencia con acumulación de tareas ni disciplina con obediencia. El rigor asociado al ideal científico (precisión, método, evidencia, coherencia, comprobación) conserva valor educativo si se transforma en **disciplina del pensamiento**, no solo en disciplina de la conducta.
 
-**Enlaces:** [Thinking Classrooms](thinking-classrooms-liljedahl.md) · [**Unidad ejemplo: tarifas / afín**](ejemplo-unidad-tarifas-exigencia-cognitiva.md) · [Bloque 8 — Problemas](../apuntes/08-resolucion-de-problemas.md) · [Modelización](modelizacion-matematica-aula.md) · [Paradigmas en una tarea](../../procesos-y-contextos-educativos/materiales/comparativa-paradigmas-tarea-matematicas.md) · [Mapa epistemológico](../../procesos-y-contextos-educativos/materiales/mapa-epistemologico-paradigmas-educativos.md) · [Gestión de aula](../../procesos-y-contextos-educativos/materiales/gestion-aula-disrupcion-matematicas.md)
+**Enlaces:** [Thinking Classrooms](thinking-classrooms-liljedahl.md) · [**Unidad ejemplo: tarifas / afín**](ejemplo-unidad-tarifas-exigencia-cognitiva.md) · [Bloque 8 — Problemas](../apuntes/06-resolucion-de-problemas.md) · [Modelización](modelizacion-matematica-aula.md) · [Paradigmas en una tarea](../../procesos-y-contextos-educativos/materiales/comparativa-paradigmas-tarea-matematicas.md) · [Mapa epistemológico](../../procesos-y-contextos-educativos/materiales/mapa-epistemologico-paradigmas-educativos.md) · [Gestión de aula](../../procesos-y-contextos-educativos/materiales/gestion-aula-disrupcion-matematicas.md)
 
 ---
 

@@ -1,6 +1,6 @@
 # Heurísticas y mediación en la resolución de problemas
 
-**Uso:** guía práctica de aula (complementa el [bloque 8](../../apuntes/08-resolucion-de-problemas.md)).  
+**Uso:** guía práctica de aula (complementa el [bloque 8](../../apuntes/06-resolucion-de-problemas.md)).  
 **No es** un formulario obligatorio para cada ejercicio.
 
 ---
@@ -119,7 +119,7 @@ No hace falta usarla cada día; sí en evidencias de CE.1–2 y 8–9.
 
 ## 8. Enlaces
 
-- [Bloque 8 — Resolución de problemas](../../apuntes/08-resolucion-de-problemas.md)  
+- [Bloque 8 — Resolución de problemas](../../apuntes/06-resolucion-de-problemas.md)  
 - [Problemas ricos](problemas-ricos.md) · [Generatrices](generatrices.md)  
 - [Thinking Classrooms](../thinking-classrooms-liljedahl.md)  
 - [Banco de errores](../errores-y-obstaculos/banco-errores-tipicos.md)

@@ -1,7 +1,7 @@
 # Ampliación · Práctica, teoría y abstracción (integrada en el apunte principal)
 
 > **Estado:** el contenido de este material **ya está integrado** en la §7 del apunte
-> [01-finalidades-ensenanza-matematicas.md](../apuntes/01-finalidades-ensenanza-matematicas.md).
+> [01-finalidades-ensenanza-matematicas.md](../apuntes/02-finalidades-ensenanza-matematicas.md).
 > Se conserva aquí como extracto de consulta rápida.
 
 ---
@@ -33,7 +33,7 @@ Lectura educativa del [platonismo](../../../09-bibliografia/autores-pensadores/0
 
 ## 7.3. Ámbitos, contextualización y profundidad disciplinar
 
-La LOMLOE permite ámbitos en 1.º–3.º ESO (véase [02 — Evolución curricular](../apuntes/02-evolucion-curricular-y-normativa.md)). Pregunta didáctica:
+La LOMLOE permite ámbitos en 1.º–3.º ESO (véase [02 — Evolución curricular](../apuntes/03-evolucion-y-elementos-curriculo-lomloe.md)). Pregunta didáctica:
 
 > ¿La integración ayuda a descubrir estructuras generales o deja las Matemáticas en plano auxiliar?
 
@@ -41,4 +41,4 @@ La LOMLOE permite ámbitos en 1.º–3.º ESO (véase [02 — Evolución curricu
 
 ---
 
-← [Volver al apunte principal](../apuntes/01-finalidades-ensenanza-matematicas.md)
+← [Volver al apunte principal](../apuntes/02-finalidades-ensenanza-matematicas.md)

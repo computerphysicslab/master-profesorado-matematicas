@@ -1,4 +1,4 @@
-# Bloque 5 · Fundamentos epistemológicos y fenomenológicos
+# Tema 10 · Análisis epistemológico de una propuesta de enseñanza (fundamentos epistemológicos y fenomenológicos)
 
 **Asignatura:** Diseño curricular e instruccional de Matemáticas  
 **Programa:** [bloque 5](../programa.md)
@@ -189,9 +189,9 @@ Para cualquier saber del currículo, el docente puede responder por escrito:
 3. **Fenómenos de anclaje** — ¿Qué situaciones lo hacen necesario?
 4. **Representaciones** — ¿Cuáles usaré y en qué orden? ¿Qué **conversiones** exijo?
 5. **Nivel de formalización** — ¿Definición intuitiva, definición formal, demostración?
-6. **Conocimientos previos y obstáculos previsibles** — (enlace con [bloque 7](07-dificultades-y-obstaculos.md))
+6. **Conocimientos previos y obstáculos previsibles** — (enlace con [bloque 7](09-diferencias-quehacer-aritmetico-algebraico.md))
 7. **Tareas de construcción vs de aplicación** — ¿Hay al menos una tarea que *introduzca* el objeto?
-8. **Criterios LOMLOE** — ¿Qué competencias y criterios conectan con este análisis? ([bloque 3](03-elementos-curriculo-lomloe.md))
+8. **Criterios LOMLOE** — ¿Qué competencias y criterios conectan con este análisis? ([bloque 3](01-curriculo-educativo-y-normativa.md))
 
 Esta lista es la base de una **unidad didáctica** con fundamento, no solo con temporalización.
 
@@ -232,12 +232,12 @@ Esta lista es la base de una **unidad didáctica** con fundamento, no solo con t
 
 | Bloque | Conexión |
 |--------|----------|
-| [3 · Currículo LOMLOE](03-elementos-curriculo-lomloe.md) | Los *sentidos* matemáticos dialogan con significados y fenómenos; CE de representar y comunicar |
+| [3 · Currículo LOMLOE](01-curriculo-educativo-y-normativa.md) | Los *sentidos* matemáticos dialogan con significados y fenómenos; CE de representar y comunicar |
 | [4 · Programación](04-programacion-didactica.md) | La secuenciación debe respetar dependencias de significado, no solo de «temas» |
-| [6 · Transposición didáctica](06-transposicion-didactica.md) | Cómo el saber académico se convierte en saber enseñable |
-| [7 · Dificultades](07-dificultades-y-obstaculos.md) | Los obstáculos a menudo nacen de un significado o representación no trabajado |
-| [8 · Resolución de problemas](08-resolucion-de-problemas.md) | Representar es heurística; los problemas son vehículo de construcción |
-| [9 · Génesis escolar](09-genesis-escolar-objetos-matematicos.md) | Trayectoria de tareas que hacen emerger el objeto |
+| [6 · Transposición didáctica](../materiales/transposicion-didactica.md) | Cómo el saber académico se convierte en saber enseñable |
+| [7 · Dificultades](09-diferencias-quehacer-aritmetico-algebraico.md) | Los obstáculos a menudo nacen de un significado o representación no trabajado |
+| [8 · Resolución de problemas](06-resolucion-de-problemas.md) | Representar es heurística; los problemas son vehículo de construcción |
+| [9 · Génesis escolar](../materiales/genesis-escolar-objetos-matematicos.md) | Trayectoria de tareas que hacen emerger el objeto |
 
 ---
 
@@ -277,7 +277,7 @@ Proceso por el cual el alumno elabora significados a través de tareas, conjetur
 Situación o fenómeno que hace aparecer el objeto como respuesta útil o necesaria.
 
 **Obstáculo epistemológico**  
-Conocimiento que en un momento fue útil y después bloquea un aprendizaje nuevo (se profundiza en el [bloque 7](07-dificultades-y-obstaculos.md)).
+Conocimiento que en un momento fue útil y después bloquea un aprendizaje nuevo (se profundiza en el [bloque 7](09-diferencias-quehacer-aritmetico-algebraico.md)).
 
 ---
 
@@ -372,10 +372,58 @@ Elige **un objeto** del currículo de ESO o Bachillerato (p. ej. proporción, ec
 
 - [Programa de la asignatura](../programa.md)
 - **[Registros de representación · Duval](../materiales/registros-representacion-duval.md)**
-- [Bloque 3 — Elementos del currículo LOMLOE](03-elementos-curriculo-lomloe.md)
+- [Bloque 3 — Elementos del currículo LOMLOE](01-curriculo-educativo-y-normativa.md)
 - [Bloque 4 — Programación didáctica](04-programacion-didactica.md)
-- [Bloque 6 — Transposición didáctica](06-transposicion-didactica.md)
-- [Bloque 7 — Dificultades y obstáculos](07-dificultades-y-obstaculos.md)
-- [Bloque 8 — Resolución de problemas](08-resolucion-de-problemas.md)
-- [Bloque 9 — Génesis escolar de los objetos](09-genesis-escolar-objetos-matematicos.md)
+- [Bloque 6 — Transposición didáctica](../materiales/transposicion-didactica.md)
+- [Bloque 7 — Dificultades y obstáculos](09-diferencias-quehacer-aritmetico-algebraico.md)
+- [Bloque 8 — Resolución de problemas](06-resolucion-de-problemas.md)
+- [Bloque 9 — Génesis escolar de los objetos](../materiales/genesis-escolar-objetos-matematicos.md)
 - [Fichas de objetos](../materiales/fichas-objetos/)
+
+<!-- CANONICO_INICIO: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-10 -->
+## Sincronizado desde el canónico — 10. Análisis epistemológico de una propuesta de enseñanza
+
+> Fuente: `asignaturas/1erTrimestre/diseno-curricular-e-instruccional-de-matematicas/sinteticos/sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md`
+
+Este tema cierra el curso con el análisis epistemológico de una propuesta de enseñanza: qué concepciones sobre las matemáticas y su aprendizaje sostienen una intervención, cómo se justifica la razón de ser de cada decisión y qué modelo epistemológico de referencia da sentido a los objetos que se enseñan. El análisis se apoya en la Teoría Antropológica de lo Didáctico y en la noción de praxeología, y se completa con la génesis escolar de los objetos matemáticos, desarrollada en el material de apoyo del repositorio.
+
+### 10.1. Análisis epistemológico de una propuesta: TAD, razón de ser y modelo epistemológico de referencia
+
+Al analizar una propuesta de enseñanza conviene hacer explícitas las creencias sobre las matemáticas y su enseñanza que suele arrastrar el quehacer docente sin que nadie las formule. La epistemología, entendida con Kuhn como la ciencia que estudia las circunstancias históricas, psicológicas y sociológicas que conducen a la génesis y evolución del conocimiento científico, ofrece las gafas teóricas para esa tarea. Entre ellas, la teoría antropológica de lo didáctico (Chevallard) describe la actividad matemática como **modelización**: construir un modelo matemático de la realidad que se quiere estudiar, trabajar con él e interpretar los resultados para contestar a las cuestiones planteadas inicialmente. La modelización puede ser externa a las matemáticas —modelos de sistemas físicos, sociales, químicos, biológicos o económicos— o interna —modelos de un sistema matemático, como hace la geometría analítica con la geometría—, y una parte muy considerable de la actividad matemática puede identificarse con ella.
+
+Desde este marco la actividad se descompone en una **praxeología** de cuatro elementos distribuidos en dos niveles. El campo de problemas plantea las cuestiones; la técnica es el procedimiento que las resuelve; la tecnología es el discurso racional que justifica la técnica; y la teoría da razón de la tecnología. Los dos primeros elementos constituyen la *praxis* y los dos últimos el *logos*. Esta rejilla se aplica directamente al análisis de propuestas sobre proporcionalidad compuesta: conviene describir el campo de problemas —valor perdido, comparación de razones, proporcionalidad compuesta—, reconocer la técnica —reducir a la unidad, calcular razones unitarias, aplicar la regla de tres— y examinar la tecnología que la sostiene. Una técnica sin una tecnología explícita se convierte en un proceso automatizado carente de significado pedagógico; una propuesta puede resolver correctamente el problema y sin embargo ser didácticamente pobre porque falte el discurso que da sentido al procedimiento.
+
+| Elemento praxeológico | Función | Ejemplo en proporcionalidad compuesta |
+|---|---|---|
+| Campo de problemas | Cuestiones que se quieren resolver | Valor perdido, comparación de recetas, regla de tres compuesta |
+| Técnica | Procedimiento de resolución | Reducir a la unidad, razones unitarias, dos pasos de la regla compuesta |
+| Tecnología | Discurso que justifica la técnica | Significado de las razones y de la igualdad entre razones |
+| Teoría | Discurso que da razón de la tecnología | Modelo de la proporcionalidad y de la función lineal |
+
+Muy ligada a esta rejilla está la noción de **razón de ser** de un objeto matemático: un problema o campo de problemas cuyos enunciados todavía pueden expresarse con saberes aprendidos anteriormente, pero que da sentido al objeto nuevo y justifica la necesidad de construirlo como medio para resolverlo. Suele presentarse como una situación introductoria y puede revivir en el aula las razones históricas que motivaron la aparición del objeto o proponer una génesis artificial que no coincide con ellas. Los enteros tienen una razón de ser básicamente algebraica: ecuaciones que no pueden resolverse en los naturales; los racionales están ligados a la medida y a la necesidad de expresar con precisión cantidades de magnitud; la derivada muestra que un mismo objeto puede atender a varias razones de ser distintas —tangentes, velocidad instantánea y áreas—. Reconocer la razón de ser es lo que permite que una secuencia introduzca el objeto con sentido en lugar de dar primero la técnica y repararla después.
+
+Para entrenar esta mirada se comparan tres situaciones de enseñanza de la divisibilidad en 1.º de ESO. En la primera se recuerdan la definición de múltiplo, divisor y número primo, la descomposición factorial y la técnica para obtener divisores, y después se pide «encuentra todos los divisores de 360»; en la segunda, sin ninguna explicación previa, se pregunta cuántas veces aparecerá 360 como resultado en una tabla de multiplicar de infinitas filas y columnas, se trabaja en grupos y solo al final se nombra la respuesta; en la tercera se anuncia que la divisibilidad ya se conoce de Primaria y se plantea el mismo encargo con ayuda entre iguales. El análisis pide decidir cuál de las tres reúne más requisitos para constituirse en razón de ser y distinguir si la tarea encomendada es un problema o un ejercicio. La diferencia no está en el cálculo final, sino en si el saber nuevo resulta necesario para responder a la pregunta.
+
+El recorrido del saber producido por un investigador hasta el saber efectivamente enseñado no es directo. La **transposición** es el proceso por el que un investigador despersonaliza y descontextualiza un resultado para comunicarlo con economía: suprime reflexiones inútiles, errores cometidos y condiciones personales del trabajo, y busca la teoría más general. Cuando el saber pasa de la institución que lo produce a otra institución de usuarios se habla de **transposición institucional**; cuando se transporta a una institución de enseñanza, de **transposición didáctica**. Las transformaciones convierten el *saber sabio* en *saber a enseñar* y este en *saber enseñado*. La **noosfera**, formada por grupos de expertos, selecciona la parte del saber sabio que se considera necesaria y diseña el currículum atendiendo a esas transformaciones, que luego se concretan en materiales como los libros de texto. Como la distancia entre estos saberes puede ser muy grande, quien enseña debe observar, analizar y evaluar la adecuación conseguida: ese es el principio de **vigilancia epistemológica**. En muchos casos los saberes escolares pierden o modifican sustancialmente su razón de ser, alejados de los usos en que tenían sentido como saber sabio; la decisión curricular de introducir los enteros en un entorno algebraico es precisamente un intento de restaurar esa razón de ser.
+
+El **modelo epistemológico de referencia** (MER) es el conjunto de cuestiones generatrices cuyas respuestas hacen emerger los distintos aspectos del objeto matemático que se quiere enseñar. La construcción escolar del conocimiento exige una recontextualización que incluya sus razones de ser: analizar el campo de problemas que origina el objeto y los que lo hacen evolucionar, junto con las técnicas que lo resuelven y las tecnologías y teorías que las justifican. El análisis del MER de una propuesta permite encontrar las motivaciones, las reflexiones y la filosofía que la sustentan desde el punto de vista del objeto; en ocasiones ese análisis es de carácter histórico-epistemológico, como ocurre con la propuesta sobre la negatividad. El modelo orienta tanto el diseño de la secuencia como el análisis de las producciones del alumnado.
+
+**Esquema de repaso — análisis de una propuesta**
+
+1. Determinar el campo de problemas y la razón de ser del objeto.
+2. Identificar las técnicas y separar las que son algorítmicas de las que exigen decisión.
+3. Buscar la tecnología que justifica cada técnica y señalar dónde falta.
+4. Aplicar la vigilancia epistemológica a la distancia entre saber sabio, saber a enseñar y saber enseñado.
+
+La negatividad ofrece un ejemplo particularmente claro de este tipo de análisis. Un estudio histórico-epistemológico rastrea los obstáculos en la *Aritmética* de Diofanto y los *Nueve capítulos* de Liu Hui (siglo III), el *Triparty* de Chuquet (1484), el *Treatise of Algebra* de MacLaurin (1748), el *Hisāb al-ŷabr wa'l muqābala* de Al-Juarismi (siglo IX), la *Géométrie* de Descartes (1637), la *Encyclopédie* de D'Alembert y Diderot (1751-72), los *Éléments d'Algèbre* de Lacroix (1799), la *Géométrie de Position* de Carnot (1803), el *Cours d'Analyse* de Cauchy (1821) y el *Treatise on Algebra* de Peacock (1830).
+
+- La razón de ser de la negatividad es el **cálculo algebraico**.
+- Inicialmente la negatividad aparece como sustraendos y como cantidades de magnitud con dos sentidos, pero no se acepta como número.
+- La aceptación de las soluciones negativas se vuelve necesaria a medida que crece el peso del discurso tecnológico-teórico y el álgebra cambia de estatus hasta ser objeto de estudio.
+- La geometría analítica y la recta real refuerzan la aceptación, pero la exigencia de justificar los objetos como resultado de una medida y de que sus propiedades obedezcan a las leyes de la aritmética sigue bloqueándola.
+- Solo se estabiliza con un álgebra abstracta cuya justificación y reglas no dependan de la aritmética y con una definición de número al margen de la medida.
+
+El análisis de una propuesta de enseñanza reúne, por tanto, tres aspectos: la epistemología de la negatividad matemática, la identificación de las praxeologías matemáticas y los objetos algebraicos que surgen en la propuesta. En el examen puede presentarse una producción de un estudiante sobre un problema de álgebra y pedir que se identifiquen los significados de las letras que moviliza o que se decida si se ubica en un quehacer más aritmético que algebraico; también puede pedirse una comparación de tres diferencias entre ambos quehaceres y su aplicación a una producción real o inventada. El currículo no se pregunta de memoria, pero sí conviene distinguir con precisión competencias específicas, saberes básicos y los *sentidos* que organizan los bloques, porque confundirlos es un error conceptual frecuente.
+
+---
+<!-- CANONICO_FIN: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-10 -->

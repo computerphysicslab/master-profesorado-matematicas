@@ -19,10 +19,14 @@ Los enlaces apuntan a las fichas en este directorio (resumen + usos detallados).
 
 ## Procesos y contextos educativos
 
+**Recopilación completa de la asignatura:** [bibliografía de Procesos y contextos](../01-asignaturas/procesos-y-contextos-educativos/bibliografia.md) (guía docente, lecturas, tutoría, diversidad, metodologías, evaluación, informes internacionales y normativa estatal/autonómica).
+
 | Prioridad | Recurso | Ficha |
 |-----------|---------|--------|
+| Alta | Guía docente: Imbernón, Coll, Cano/Cebollero, Tomlinson, Torrego/Negro, Marrasé | [bibliografía de la asignatura](../01-asignaturas/procesos-y-contextos-educativos/bibliografia.md) |
 | Alta | *Educational Psychology* (Seifert & Sutton) — motivación, aula, evaluación | [psicologia/seifert-sutton-…](psicologia/seifert-sutton-educational-psychology.md) |
 | Media | *Fundamentos…* (Godino et al.) — comunidad de clase, roles | [didactica-matematicas/godino-fundamentos-…](didactica-matematicas/godino-fundamentos-ensenanza-aprendizaje.md) |
+| Media | Autores-pensadores Dewey, Freire, Ausubel, Vigotsky, Durkheim, Bourdieu, Bernstein | [índice de autores](autores-pensadores/INDICE.md) |
 
 ---
 

@@ -1,6 +1,6 @@
 # Concepciones de Ernest y dimensiones de Rico · Desarrollo
 
-**Relación:** desarrollo detallado de las §§ 3 y 5 del apunte [01-finalidades-ensenanza-matematicas.md](../apuntes/01-finalidades-ensenanza-matematicas.md).  
+**Relación:** desarrollo detallado de las §§ 3 y 5 del apunte [01-finalidades-ensenanza-matematicas.md](../apuntes/02-finalidades-ensenanza-matematicas.md).  
 **Origen:** contenido histórico del apunte de finalidades (versión completa previa a la modularización).
 
 ---
@@ -107,4 +107,4 @@ Formación de una ciudadanía crítica capaz de examinar el uso social de las ma
 
 ---
 
-← [Volver al apunte principal](../apuntes/01-finalidades-ensenanza-matematicas.md)
+← [Volver al apunte principal](../apuntes/02-finalidades-ensenanza-matematicas.md)

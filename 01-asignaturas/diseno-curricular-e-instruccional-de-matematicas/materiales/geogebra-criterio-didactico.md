@@ -3,7 +3,7 @@
 **Asignatura:** Diseño curricular e instruccional de Matemáticas  
 **Uso:** decidir *cuándo*, *para qué* y *cómo* usar GeoGebra (u otra geometría/álgebra dinámica) sin convertir la clase en un tutorial de botones.
 
-**Enlaces:** [Registros Duval](registros-representacion-duval.md) · [Bloque 5](../apuntes/05-fundamentos-epistemologicos-fenomenologicos.md) · [Bloque 8](../apuntes/08-resolucion-de-problemas.md) · [Thinking Classrooms](thinking-classrooms-liljedahl.md) · [Heurísticas](banco-problemas/heuristicas-y-mediacion.md) · [IA en el aula](../../../02-apuntes/tecnologia-educativa/ia-en-el-aula-matematicas.md)
+**Enlaces:** [Registros Duval](registros-representacion-duval.md) · [Bloque 5](../apuntes/10-analisis-epistemologico-propuesta.md) · [Bloque 8](../apuntes/06-resolucion-de-problemas.md) · [Thinking Classrooms](thinking-classrooms-liljedahl.md) · [Heurísticas](banco-problemas/heuristicas-y-mediacion.md) · [IA en el aula](../../../02-apuntes/tecnologia-educativa/ia-en-el-aula-matematicas.md)
 
 > GeoGebra es un **medio** para pensar matemáticamente (representar, conjeturar, convertir registros, comprobar). No es un objetivo de aprendizaje en sí mismo, salvo que el criterio lo diga explícitamente.
 
@@ -195,7 +195,7 @@ Sirve cuando no hay aula de informática.
 | Pieza del repo | Uso conjunto |
 |----------------|--------------|
 | [Duval](registros-representacion-duval.md) | Conversiones; no confundir tratamiento gráfico con comprensión |
-| [Resolución de problemas](../apuntes/08-resolucion-de-problemas.md) | GeoGebra como medio de ensayo controlado, no como atajo al número |
+| [Resolución de problemas](../apuntes/06-resolucion-de-problemas.md) | GeoGebra como medio de ensayo controlado, no como atajo al número |
 | [Thinking Classrooms](thinking-classrooms-liljedahl.md) | Puede convivir: exploración en grupos y *después* contraste dinámico |
 | [Fichas de objeto](fichas-objetos/) | Ya piden múltiples representaciones; GeoGebra es un soporte |
 | [Problemas ricos](banco-problemas/problemas-ricos.md) | Varias tarifas / secantes / lugares como tareas previas al software |

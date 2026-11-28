@@ -28,4 +28,4 @@ Desde la Ley General de Educación (LGE) de 1970 (aún en el franquismo) hasta l
 
 - [Línea temporal de leyes educativas](../../01-asignaturas/procesos-y-contextos-educativos/materiales/linea-temporal-leyes-educativas.md)
 - [Fichas de leyes educativas](../../01-asignaturas/procesos-y-contextos-educativos/materiales/leyes-educativas/)
-- [Evolución curricular y normativa](../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/02-evolucion-curricular-y-normativa.md)
+- [Evolución curricular y normativa](../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/03-evolucion-y-elementos-curriculo-lomloe.md)

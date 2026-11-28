@@ -265,8 +265,8 @@ Esa plantilla muestra con claridad por qué una actividad corresponde a una comp
 
 ## Material relacionado
 
-- [01 — Finalidades de la enseñanza de las Matemáticas](../apuntes/01-finalidades-ensenanza-matematicas.md)
-- [02 — Evolución curricular y normativa](../apuntes/02-evolucion-curricular-y-normativa.md)
+- [01 — Finalidades de la enseñanza de las Matemáticas](../apuntes/02-finalidades-ensenanza-matematicas.md)
+- [02 — Evolución curricular y normativa](../apuntes/03-evolucion-y-elementos-curriculo-lomloe.md)
 - [Ejemplos de contextos sociocríticos](ejemplos-contextos-sociocriticos-matematicas.md)
 - [Modelización matemática en el aula](modelizacion-matematica-aula.md)
 - [Exigencia cognitiva, disciplina y razonamiento](exigencia-cognitiva-disciplina-razonamiento.md)

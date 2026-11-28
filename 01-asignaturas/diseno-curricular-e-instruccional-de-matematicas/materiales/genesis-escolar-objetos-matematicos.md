@@ -57,7 +57,7 @@ Una **cuestión generatriz** es una pregunta o encargo que:
 
 | Fase | Rol del alumno | Rol del profesor |
 |------|----------------|------------------|
-| Apertura | Se implica en la cuestión | Propone el reto; garantiza aceptación ([bloque 8](08-resolucion-de-problemas.md)) |
+| Apertura | Se implica en la cuestión | Propone el reto; garantiza aceptación ([bloque 8](../apuntes/06-resolucion-de-problemas.md)) |
 | Exploración | Prueba, dibuja, calcula, se equivoca | Observa; media sin matar el problema |
 | Comparación | Argumenta y escucha | Selecciona producciones; gestiona el debate |
 | Emergencia | Reconoce la idea común | **Institucionaliza**: fija el saber |
@@ -73,11 +73,11 @@ La **institucionalización** es el momento delicado: si llega demasiado pronto, 
 
 | Bloque | Aporte a la génesis |
 |--------|---------------------|
-| [5 · Epistemología / fenomenología](05-fundamentos-epistemologicos-fenomenologicos.md) | Qué significados y fenómenos sostienen el objeto |
-| [6 · Transposición](06-transposicion-didactica.md) | Qué versión del objeto es enseñable en este curso |
-| [7 · Dificultades](07-dificultades-y-obstaculos.md) | Qué obstáculos anticipar en la trayectoria |
-| [8 · Problemas](08-resolucion-de-problemas.md) | Qué tareas abren y consolidan la génesis |
-| [3–4 · Currículo y programación](03-elementos-curriculo-lomloe.md) | En qué criterios y sesiones se encaja |
+| [5 · Epistemología / fenomenología](../apuntes/10-analisis-epistemologico-propuesta.md) | Qué significados y fenómenos sostienen el objeto |
+| [6 · Transposición](transposicion-didactica.md) | Qué versión del objeto es enseñable en este curso |
+| [7 · Dificultades](../apuntes/09-diferencias-quehacer-aritmetico-algebraico.md) | Qué obstáculos anticipar en la trayectoria |
+| [8 · Problemas](../apuntes/06-resolucion-de-problemas.md) | Qué tareas abren y consolidan la génesis |
+| [3–4 · Currículo y programación](../apuntes/01-curriculo-educativo-y-normativa.md) | En qué criterios y sesiones se encaja |
 
 La génesis escolar es el **diseño temporal** de todo eso: no solo *qué* objeto, sino *en qué orden de experiencias*.
 
@@ -285,16 +285,16 @@ Elige un objeto de ESO o Bachillerato y diseña su **génesis escolar** en 4–6
 6. **Criterios LOMLOE** y evidencias de evaluación de la *construcción*.  
 7. **Encaje temporal** en la programación anual (n.º de sesiones).
 
-Esta tarea conecta de forma natural con el producto de secuenciación del [bloque 4](04-programacion-didactica.md) y con el análisis del [bloque 5](05-fundamentos-epistemologicos-fenomenologicos.md).
+Esta tarea conecta de forma natural con el producto de secuenciación del [bloque 4](../apuntes/04-programacion-didactica.md) y con el análisis del [bloque 5](../apuntes/10-analisis-epistemologico-propuesta.md).
 
 ---
 
 ## Material relacionado
 
 - [Programa de la asignatura (9 bloques)](../programa.md)
-- [Bloque 5 — Fundamentos epistemológicos y fenomenológicos](05-fundamentos-epistemologicos-fenomenologicos.md)
-- [Bloque 6 — Transposición didáctica](06-transposicion-didactica.md)
-- [Bloque 7 — Dificultades y obstáculos](07-dificultades-y-obstaculos.md)
-- [Bloque 8 — Resolución de problemas](08-resolucion-de-problemas.md)
-- [Bloque 3 — Currículo LOMLOE](03-elementos-curriculo-lomloe.md)
-- [Bloque 4 — Programación didáctica](04-programacion-didactica.md)
+- [Bloque 5 — Fundamentos epistemológicos y fenomenológicos](../apuntes/10-analisis-epistemologico-propuesta.md)
+- [Bloque 6 — Transposición didáctica](transposicion-didactica.md)
+- [Bloque 7 — Dificultades y obstáculos](../apuntes/09-diferencias-quehacer-aritmetico-algebraico.md)
+- [Bloque 8 — Resolución de problemas](../apuntes/06-resolucion-de-problemas.md)
+- [Bloque 3 — Currículo LOMLOE](../apuntes/01-curriculo-educativo-y-normativa.md)
+- [Bloque 4 — Programación didáctica](../apuntes/04-programacion-didactica.md)

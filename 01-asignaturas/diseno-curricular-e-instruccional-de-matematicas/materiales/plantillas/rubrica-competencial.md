@@ -1,6 +1,6 @@
 # Plantilla · Rúbrica competencial (Matemáticas)
 
-**Apunte de apoyo:** [Bloque 3](../../apuntes/03-elementos-curriculo-lomloe.md) · [Bloque 4](../../apuntes/04-programacion-didactica.md) · [Bloque 8](../../apuntes/08-resolucion-de-problemas.md)
+**Apunte de apoyo:** [Bloque 3](../../apuntes/01-curriculo-educativo-y-normativa.md) · [Bloque 4](../../apuntes/04-programacion-didactica.md) · [Bloque 8](../../apuntes/06-resolucion-de-problemas.md)
 
 > Adapta los descriptores a **tus criterios** autonómicos y al instrumento (problema, portfolio, exposición, prueba…). Los niveles son orientativos (4 niveles). Puedes usar solo 3.
 

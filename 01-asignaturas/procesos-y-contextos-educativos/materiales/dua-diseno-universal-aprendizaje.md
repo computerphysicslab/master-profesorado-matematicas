@@ -109,7 +109,7 @@ Implica, entre otras cosas:
 
 - CAST — *Universal Design for Learning* (pautas y principios).  
 - LOMLOE y RD de enseñanzas mínimas (ESO / Bachillerato): atención a la diversidad y diseño de programaciones.  
-- Materiales del repo: [Tema 1 Procesos y contextos](../apuntes/01-evolucion-historica-sistema-educativo-paradigmas.md) · [Elementos LOMLOE Matemáticas](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/03-elementos-curriculo-lomloe.md) · [Programación didáctica](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/04-programacion-didactica.md)
+- Materiales del repo: [Tema 1 Procesos y contextos](../apuntes/01-evolucion-historica-sistema-educativo-paradigmas.md) · [Elementos LOMLOE Matemáticas](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/01-curriculo-educativo-y-normativa.md) · [Programación didáctica](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/04-programacion-didactica.md)
 
 ---
 

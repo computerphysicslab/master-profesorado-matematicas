@@ -1,7 +1,7 @@
 # Tarea: Cambiando áreas, cambiando perímetros
 
 **Tipo:** tarea de suelo bajo y techo alto (*low-floor, high-ceiling*)  
-**Bloque de referencia:** [08 · Resolución de problemas](../../apuntes/08-resolucion-de-problemas.md)  
+**Bloque de referencia:** [08 · Resolución de problemas](../../apuntes/06-resolucion-de-problemas.md)  
 **Nivel orientativo:** 1.º–3.º ESO (adaptable a Primaria y a 4.º ESO / Bachillerato con extensiones algebraicas)
 
 ---

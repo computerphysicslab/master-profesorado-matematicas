@@ -211,7 +211,7 @@ Objetivo: que todos trabajen en resolución de problemas aprovechando todo el pe
 - Neurodivergencia en el aula: [neurodivergencia-aula-matematicas.md](../../01-asignaturas/psicologia-del-desarrollo-y-de-la-educacion/materiales/neurodivergencia-aula-matematicas.md)
 - Guía práctica de acción docente (ritmos, roles, feedback): [guia-practica-accion-docente.md](../../03-materiales/psicologia/guia-practica-accion-docente.md)
 - Autores: [Bruner](../../09-bibliografia/autores-pensadores/bruner.md) (andamiaje) · [Vygotsky](../../09-bibliografia/autores-pensadores/vygotsky.md) (ZDP)
-- Bloque de dificultades y obstáculos: [07-dificultades-y-obstaculos.md](../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/07-dificultades-y-obstaculos.md)
+- Bloque de dificultades y obstáculos: [07-dificultades-y-obstaculos.md](../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/09-diferencias-quehacer-aritmetico-algebraico.md)
 - NRICH: https://nrich.maths.org/
 
 ---

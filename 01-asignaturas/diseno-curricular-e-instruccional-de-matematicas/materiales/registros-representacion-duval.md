@@ -1,7 +1,7 @@
 # Registros de representación (Duval) en el aula de Matemáticas
 
 **Asignatura:** Diseño curricular e instruccional de Matemáticas  
-**Apuntes:** [Bloque 5 — Epistemología y fenomenología](../apuntes/05-fundamentos-epistemologicos-fenomenologicos.md) · [Bloque 7 — Dificultades](../apuntes/07-dificultades-y-obstaculos.md) · [Bloque 8 — Resolución de problemas](../apuntes/08-resolucion-de-problemas.md)  
+**Apuntes:** [Bloque 5 — Epistemología y fenomenología](../apuntes/10-analisis-epistemologico-propuesta.md) · [Bloque 7 — Dificultades](../apuntes/09-diferencias-quehacer-aritmetico-algebraico.md) · [Bloque 8 — Resolución de problemas](../apuntes/06-resolucion-de-problemas.md)  
 **Fichas de objeto:** [fracción](fichas-objetos/fraccion.md) · [función lineal](fichas-objetos/funcion-lineal.md) · [derivada](fichas-objetos/derivada.md) · [probabilidad](fichas-objetos/probabilidad.md)  
 **Tecnología:** [GeoGebra con criterio didáctico](geogebra-criterio-didactico.md)
 
@@ -238,7 +238,7 @@ No sustituye el currículo ni la normativa autonómica: orienta el **análisis d
 
 ## Enlaces del repo
 
-- [Bloque 5](../apuntes/05-fundamentos-epistemologicos-fenomenologicos.md) · [Bloque 7](../apuntes/07-dificultades-y-obstaculos.md) · [Bloque 8](../apuntes/08-resolucion-de-problemas.md)  
+- [Bloque 5](../apuntes/10-analisis-epistemologico-propuesta.md) · [Bloque 7](../apuntes/09-diferencias-quehacer-aritmetico-algebraico.md) · [Bloque 8](../apuntes/06-resolucion-de-problemas.md)  
 - [GeoGebra con criterio didáctico](geogebra-criterio-didactico.md) · [Thinking Classrooms](thinking-classrooms-liljedahl.md)  
 - [Problemas ricos](banco-problemas/problemas-ricos.md) · [Heurísticas](banco-problemas/heuristicas-y-mediacion.md)  
 - [Glosario de la asignatura](../glosario.md)

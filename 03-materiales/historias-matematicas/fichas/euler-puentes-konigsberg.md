@@ -118,5 +118,5 @@ Modelizar; conjeturar y **demostrar imposibilidad**; representar; comunicar el a
 ## 9. Material relacionado en el repo
 
 - [Generatrices y problemas de razonamiento](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/materiales/banco-problemas/)  
-- [Bloque 8 — Resolución de problemas](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/08-resolucion-de-problemas.md)  
+- [Bloque 8 — Resolución de problemas](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/06-resolucion-de-problemas.md)  
 - [Catálogo de historias](../indices/catalogo.md)

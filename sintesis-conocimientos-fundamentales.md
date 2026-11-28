@@ -43,7 +43,7 @@ Pólya y Schoenfeld ofrecen marcos para la resolución de problemas: comprender,
 
 Las metodologías —aprendizaje basado en proyectos, trabajo cooperativo, uso de Python o GeoGebra— no son recetas universales: su valor depende de si permiten trabajar las competencias pretendidas, de si respetan la carga cognitiva y de si se adaptan al contexto real del grupo. La innovación no equivale automáticamente a mejora; debe justificarse por sus finalidades educativas, sus evidencias y sus costes de implementación.
 
-> En el repositorio: [finalidades](01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/01-finalidades-ensenanza-matematicas.md) · [competencias específicas](01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/materiales/ejemplos-competencias-especificas-matematicas.md) · [STEM en la práctica](01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/materiales/descriptores-stem-practica-matematicas.md) · [situaciones de aprendizaje](04-pbl-abp/situaciones-aprendizaje/) · [Pólya](09-bibliografia/autores-pensadores/05-educacion-matematica/polya.md) · [Schoenfeld](09-bibliografia/autores-pensadores/05-educacion-matematica/schoenfeld.md).
+> En el repositorio: [finalidades](01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/02-finalidades-ensenanza-matematicas.md) · [competencias específicas](01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/materiales/ejemplos-competencias-especificas-matematicas.md) · [STEM en la práctica](01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/materiales/descriptores-stem-practica-matematicas.md) · [situaciones de aprendizaje](04-pbl-abp/situaciones-aprendizaje/) · [Pólya](09-bibliografia/autores-pensadores/05-educacion-matematica/polya.md) · [Schoenfeld](09-bibliografia/autores-pensadores/05-educacion-matematica/schoenfeld.md).
 
 ## Currículo, autonomía y atención a la diversidad
 
@@ -51,7 +51,7 @@ El sistema educativo español se articula en niveles de concreción curricular. 
 
 La autonomía profesional no es absoluta: se ejerce dentro de un marco normativo y de acuerdos de centro. La libertad de cátedra existe, pero no autoriza a ignorar los criterios de evaluación ni a renunciar a la atención a la diversidad. Las necesidades específicas de apoyo educativo (NEAE) y las dificultades específicas de aprendizaje (DEA), incluida la discalculia, requieren observación, coordinación con orientación y diseño de medidas ordinarias y, cuando proceda, específicas. El docente de materia no diagnostica en solitario, pero sí diseña y adapta.
 
-> En el repositorio: [evolución curricular y normativa](01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/02-evolucion-curricular-y-normativa.md) · [discalculia y DEA](01-asignaturas/psicologia-del-desarrollo-y-de-la-educacion/materiales/discalculia-y-dea-matematicas.md).
+> En el repositorio: [evolución curricular y normativa](01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/03-evolucion-y-elementos-curriculo-lomloe.md) · [discalculia y DEA](01-asignaturas/psicologia-del-desarrollo-y-de-la-educacion/materiales/discalculia-y-dea-matematicas.md).
 
 ## Evaluación formativa, *feedback* y el error
 

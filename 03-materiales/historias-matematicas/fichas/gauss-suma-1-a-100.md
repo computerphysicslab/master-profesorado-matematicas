@@ -141,5 +141,5 @@ Reconocer patrones; generalizar; representar; comunicar el razonamiento; conjetu
 ## 9. Material relacionado en el repo
 
 - [Generatrices (álgebra / patrones)](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/materiales/banco-problemas/generatrices.md)
-- [Bloque 8 — Problemas](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/08-resolucion-de-problemas.md)
-- [Bloque 9 — Génesis](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/09-genesis-escolar-objetos-matematicos.md)
+- [Bloque 8 — Problemas](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/06-resolucion-de-problemas.md)
+- [Bloque 9 — Génesis](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/materiales/genesis-escolar-objetos-matematicos.md)

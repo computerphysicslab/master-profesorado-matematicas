@@ -114,5 +114,5 @@ Modelizar una situación; usar proporcionalidad y geometría; representar; comun
 
 - **SA completa (6 sesiones):** [¿Cuánto mide realmente la Tierra?](../../../04-pbl-abp/situaciones-aprendizaje/sa-eratostenes-3eso.md) — producto, CE, DUA, socioafectivo
 - [Banco de generatrices (geometría)](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/materiales/banco-problemas/generatrices.md)
-- [Bloque 8 — Resolución de problemas](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/08-resolucion-de-problemas.md)
-- [Bloque 9 — Génesis escolar](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/09-genesis-escolar-objetos-matematicos.md)
+- [Bloque 8 — Resolución de problemas](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/apuntes/06-resolucion-de-problemas.md)
+- [Bloque 9 — Génesis escolar](../../../01-asignaturas/diseno-curricular-e-instruccional-de-matematicas/materiales/genesis-escolar-objetos-matematicos.md)

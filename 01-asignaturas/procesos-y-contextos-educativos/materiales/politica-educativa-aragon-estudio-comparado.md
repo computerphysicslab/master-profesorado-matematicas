@@ -9,7 +9,7 @@ parent: Materiales Procesos
 **Asignatura:** Procesos y contextos educativos (también Diseño curricular / Practicum en Aragón).  
 **Tipo:** estudio comparado · no sustituye el texto oficial de las normas.
 
-**Relacionado en el repo:** [Temarios Matemáticas Aragón](../../diseno-curricular-e-instruccional-de-matematicas/materiales/temarios-matematicas-aragon/) · [Evolución curricular y normativa](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/02-evolucion-curricular-y-normativa.md) · [Mapa del sistema educativo](mapa-sistema-educativo.md) · [Mapa de atención a la diversidad](mapa-medidas-atencion-diversidad.md) · [Leyes educativas](leyes-educativas/) · [Libertad de cátedra](../../../02-apuntes/legislacion-educativa/libertad-catedra-volumen-legislativo.md) · [Gestión de aula y disrupción](gestion-aula-disrupcion-matematicas.md) · [Guía de convivencia](guia-convivencia-mediacion.md)
+**Relacionado en el repo:** [Temarios Matemáticas Aragón](../../diseno-curricular-e-instruccional-de-matematicas/materiales/temarios-matematicas-aragon/) · [Evolución curricular y normativa](../../diseno-curricular-e-instruccional-de-matematicas/apuntes/03-evolucion-y-elementos-curriculo-lomloe.md) · [Mapa del sistema educativo](mapa-sistema-educativo.md) · [Mapa de atención a la diversidad](mapa-medidas-atencion-diversidad.md) · [Leyes educativas](leyes-educativas/) · [Libertad de cátedra](../../../02-apuntes/legislacion-educativa/libertad-catedra-volumen-legislativo.md) · [Gestión de aula y disrupción](gestion-aula-disrupcion-matematicas.md) · [Guía de convivencia](guia-convivencia-mediacion.md)
 
 ---
 
