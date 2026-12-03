@@ -69,6 +69,8 @@ El material de estudio se complementa con las diapositivas de los temas 0 al 3 y
 
 > Fuente: `asignaturas/1erTrimestre/sociedad-familia-y-procesos-grupales/Sociologia/sinteticos/sintetico-canonico-sociedad-familia-y-procesos-grupales-sociologia.md`
 
+- Transcripción 2026-12-02 — comentarios adicionales sobre grupo de iguales, multiculturalidad, diversidad cultural y prevención de la violencia de género (02 dic 2026).
+
 **Slides (fuente principal, `/slides/`)**: `tema-0-introducccion.pdf`; `tema-1-sociedad-y-educacion-ssocializaciones-multiples-y-funciones-sociales-de-la-educacion.pdf`; `tema-2-familia-y-educacion.pdf`; `tema-3-familia-genero-y-cultura.pdf`; `presentacion-sfypg-g7-2026-27.pdf`.
 
 **Comentarios adicionales incorporados a los apuntes** (temas 1-2): matices sobre las etapas de Berger y Luckmann, socialización ampliada, brecha digital y edadismo, agentes, socialización múltiple, funciones sociales de la educación, desigualdades, estudio de Zaragoza y modelos familiares de alto/bajo contexto (§1.3-1.7 y §2.1-2.2); los documentos de 25 de noviembre amplían el tema 2 (§2.7-2.9).

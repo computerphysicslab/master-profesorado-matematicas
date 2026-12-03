@@ -84,3 +84,33 @@ Ver [../README.md](../README.md).
 
 ---
 <!-- CANONICO_FIN: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-anexo-ideas-clave-para-el-examen -->
+
+<!-- CANONICO_INICIO: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-11 -->
+## Sincronizado desde el canónico — 11. Participación, problemas y matices competenciales
+
+> Fuente: `asignaturas/1erTrimestre/diseno-curricular-e-instruccional-de-matematicas/sinteticos/sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md`
+
+### 11.1. Lectura didáctica de la participación en foros
+
+La participación en espacios de discusión académica no solo aporta información sobre quién interviene más, sino sobre cómo se construye el aprendizaje compartido. Resulta útil observar el volumen de intervenciones, la longitud y elaboración de los comentarios, la presencia de respuestas a otras aportaciones y los momentos del curso en que se concentra la actividad. Una participación desigual es habitual: algunas personas intervienen mucho y otras poco, y los picos de actividad suelen aparecer al inicio y cerca del cierre. Desde el punto de vista didáctico, este patrón invita a diseñar consignas que favorezcan la interacción sostenida, la concreción en ejemplos y la aportación de valor más allá de lo ya dicho.
+
+| Indicador | Qué informa | Implicación docente |
+|---|---|---|
+| Hilos con respuesta | Grado de diálogo real | Plantear preguntas que exijan contraste o ampliación. |
+| Comentarios concentrados en temas concretos | Zonas de mayor interés o claridad | Usar ejemplos específicos para activar la discusión. |
+| Caída en fases finales | Cansancio, saturación o falta de tiempo | Dosificar tareas y conectar con entregas reales. |
+
+### 11.2. Equilibrio entre problemas y ejercicios
+
+Los ejercicios son necesarios para afianzar técnicas, ganar fluidez y automatizar procedimientos, pero no deben desplazar a los problemas. Un problema exige decidir, representar, elegir estrategias y comprobar el sentido de la solución; un ejercicio suele aplicar un procedimiento ya conocido. La proporción adecuada no se fija con una cifra universal, porque depende del curso, del contenido y del grupo, pero sí conviene evitar el modelo en que casi todo el tiempo se dedica a rutinas y los problemas quedan relegados al final. La selección de ejercicios debe justificarse por su aportación conceptual o procedimental, no solo por su dificultad técnica.
+
+### 11.3. Grupos heterogéneos, estimación y comunicación matemática
+
+En el trabajo en grupos heterogéneos, conviene evitar que una sola persona acapare la resolución. Estrategias como un único rotulador, rotación de roles, memoria individual, responsabilidad compartida y combinación de calificación individual y grupal ayudan a equilibrar la participación. La reflexión final sobre lo aprendido aporta evidencias de metacognición y de funcionamiento del equipo.
+
+La estimación y el sentido del resultado son componentes importantes de la competencia matemática: antes de calcular, el alumnado puede anticipar si la solución será grande, pequeña o razonable en el contexto. En la evaluación de la comunicación matemática no basta con obtener un resultado correcto; hacen falta producciones donde se observe el razonamiento, como informes, presentaciones o explicaciones argumentadas.
+
+### 11.4. Matices entre competencias específicas
+
+Las competencias específicas cercanas se distinguen por su énfasis. CM1 se orienta a la resolución de problemas y la modelización; CM2, a la obtención y tratamiento de información matemática; CM4, al razonamiento y la argumentación; CM5, a las conexiones intramatemáticas; CM6, a las conexiones con otras materias o contextos externos; y CM8, a la comunicación matemática. La CM6 se acerca a CM1, pero cambia el foco: no solo resolver, sino reconocer y aplicar la relación de las matemáticas con otros ámbitos.
+<!-- CANONICO_FIN: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-11 -->

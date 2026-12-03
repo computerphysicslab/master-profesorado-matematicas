@@ -102,6 +102,8 @@ Consulta siempre [Educaragon – Normativa](https://educa.aragon.es/).
 
 > Fuente: `asignaturas/1erTrimestre/diseno-curricular-e-instruccional-de-matematicas/sinteticos/sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md`
 
+- Transcripción 2026-12-01 — comentarios adicionales sobre participación en foro, problemas, ejercicios, grupos heterogéneos y competencias (01 dic 2026).
+
 **Materiales de clase (`slides/`, 13 PDF y 1 imagen):**
 
 1. `01-tema-1-curriculo-clase-23-09.pdf`

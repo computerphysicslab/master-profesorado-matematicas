@@ -206,4 +206,24 @@ Objetivos: identificar causas, analizar modelos de atracción, averiguar el pape
 **Oliver y Valls (2004)**: involucrar a adolescentes y allegados; redefinir amor y violencia; el amor como construcción social aprendida; reflexionar modelos de atracción. El **aprendizaje dialógico** (Flecha, 2000, para contrarrestar la dinámica exclusora) previene actitudes violentas y promueve relaciones igualitarias distinguiendo amor de violencia mediante diálogo en pequeño y gran grupo con niño/a, familia, docentes, comunidad e iguales. Ideas para grupos interactivos: mitos de lo masculino/femenino, modelos de masculinidad, cine-fórum, revistas adolescentes, TV, letras de reggaetón, experiencias personales. El testimonio de Ramis, Martín & Iñiguez (2014) recoge el hallazgo ("¿por qué no me enamoro de mis amigos?", "yo tengo un papel activo") y sus efectos a largo plazo. Conclusión (Gómez, 2004, p. 156; Freire): "no somos seres de adaptación (se adaptan los animales) sino de **TRANSFORMACIÓN**".
 
 ---
+
+
+### 3.5. Modelos de gestión de la diversidad cultural en el aula
+
+La gestión educativa de la diversidad cultural puede adoptar formas muy distintas. La segregación o guetización concentra al alumnado por origen o condición social y reduce las oportunidades de interacción; la asimilación exige que el alumnado diverso se adapte a la cultura mayoritaria sin reconocimiento real de su identidad; el multiculturalismo puede limitarse a la coexistencia de culturas; y el modelo intercultural inclusivo apuesta por el diálogo, la igualdad de derechos y la participación compartida.
+
+| Modelo | Lógica principal | Riesgo o potencial educativo |
+|---|---|---|
+| Segregación | Separación de grupos. | Refuerza desigualdades y reduce la convivencia. |
+| Asimilación | Adaptación unilateral a la cultura mayoritaria. | Invisibiliza identidades y genera exclusión simbólica. |
+| Multiculturalismo | Coexistencia de culturas. | Puede quedarse en descripción si no hay interacción. |
+| Interculturalidad inclusiva | Diálogo, igualdad y participación. | Favorece convivencia, aprendizaje y cohesión. |
+
+En la práctica, los grupos heterogéneos dentro del aula ordinaria, el apoyo compartido y las comunidades de aprendizaje son estrategias coherentes con la inclusión. Estas medidas se asocian a mejoras en convivencia, reducción del absentismo y mejores oportunidades de aprendizaje, siempre que se acompañen de planificación, seguimiento y coordinación de la comunidad educativa.
+
+### 3.6. Prevención de la violencia de género desde la base social
+
+La prevención de la violencia de género exige intervenir en las causas, no solo en las manifestaciones visibles. El proceso de socialización influye en la forma de entender las relaciones afectivo-sexuales, los roles de género, el poder, el consentimiento y el respeto. Los mensajes transmitidos por la familia, el grupo de iguales, los medios, la publicidad, las letras de canciones, los programas de telerrealidad o la pornografía consumida precozmente pueden distorsionar la idea de relación afectiva.
+
+La educación afectivo-sexual debe formar parte del currículo y del trabajo comunitario del centro. El objetivo es deconstruir modelos violentos o desiguales y promover relaciones respetuosas, corresponsables e igualitarias. El modelo dialógico de prevención social propone trabajar mediante el diálogo en pequeño y gran grupo, identificar mitos, analizar modelos de atracción, revisar discursos culturales y construir alternativas. Cuando los materiales o metodologías quedan descontextualizados, conviene actualizarlos y replantearlos, pero sin abandonar el abordaje educativo del problema.
 <!-- CANONICO_FIN: sintetico-canonico-sociedad-familia-y-procesos-grupales-sociologia.md::sec-3 -->
