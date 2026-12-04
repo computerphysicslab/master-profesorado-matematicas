@@ -22,7 +22,7 @@ Leyenda: **Operativo** · **Parcial** · **Reserva** · **Vacío**
 
 ## Actualización de contenido (24/11/2026)
 
-Tras la llegada de nuevas presentaciones y grabaciones, se han actualizado los sintéticos canónicos de **Psicología del desarrollo y de la educación**, **Diseño curricular e instruccional de Matemáticas** y **Procesos y contextos educativos**, y se ha ejecutado `sincronizar-canonicos-repo.py`: los bloques gestionados de seis archivos de `01-asignaturas/` han pasado a reflejar la nueva redacción. No hay cambios de carpeta ni de taxonomía; el diagnóstico de madurez de la tabla anterior sigue vigente.
+Tras la llegada de nuevas presentaciones y comentarios de clase, se han actualizado los sintéticos canónicos de **Psicología del desarrollo y de la educación**, **Diseño curricular e instruccional de Matemáticas** y **Procesos y contextos educativos**, y se ha ejecutado `sincronizar-canonicos-repo.py`: los bloques gestionados de seis archivos de `01-asignaturas/` han pasado a reflejar la nueva redacción. No hay cambios de carpeta ni de taxonomía; el diagnóstico de madurez de la tabla anterior sigue vigente.
 
 ## Reajuste del temario de Diseño curricular (28/11/2026)
 

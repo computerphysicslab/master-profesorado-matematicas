@@ -222,7 +222,7 @@ Mantener la primacía del **criterio** sobre el formato de la prueba.
 
 > Fuente: `asignaturas/1erTrimestre/diseno-curricular-e-instruccional-de-matematicas/sinteticos/sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md`
 
-Las transcripciones de 12 de octubre y 10 de noviembre son la guía práctica de este bloque.
+Las sesiones de 12 de octubre y 10 de noviembre son la guía práctica de este bloque.
 
 ### 4.1. Qué contiene (y qué no) la programación
 
@@ -234,11 +234,17 @@ Las transcripciones de 12 de octubre y 10 de noviembre son la guía práctica de
 - **Elementos transversales:** antes había una lista en la LOMCE (tecnologías, salud, seguridad vial, género...); ahora no, hay que rastrearlos en el articulado de la normativa nueva.
 - **Contextualización:** se puede inventar un centro del medio rural o semirural sin nombrarlo, para poder hablar de «según el proyecto curricular de etapa y el plan lector» sin contradecir a un tribunal que conozca el centro. No hace falta incluir alumnado con adaptación curricular significativa; basta con medidas generales de atención a la diversidad.
 
+El diseño de una unidad o de una propuesta propia exige algo más que repartir el contenido en sesiones semanales: hay que poder justificar por qué se introduce cada concepto en un orden y con una forma determinados. Un ejemplo traído a clase es la conveniencia de trabajar la integral definida antes que la derivada como función inversa, porque el área acumulada ofrece un punto de entrada con sentido antes de formalizar el teorema fundamental. Del mismo modo, muchas guías de profesorado funcionan solo como solucionarios: una propuesta docente completa añade la intención didáctica, los objetivos de aprendizaje y la anticipación de los errores previsibles del alumnado. La elaboración de materiales propios es parte del oficio, pero su valor depende de pilotarlos en el aula y de ajustarlos a partir de lo observado.
+
+Conviene además distinguir el **diseño** del mero **reparto temporal**. Un manual suele organizarse por páginas: tantas páginas por sesión, cuatro o cinco sesiones por unidad según las horas semanales del curso, y el tema se cierra cada dos semanas. Ese esquema es cómodo, pero traslada al alumnado una idea empobrecida de lo que se va a evaluar, porque los apartados previos a la situación de aprendizaje (activación de conocimientos previos) y los posteriores a la unidad (profundiza, laboratorio, taller de matemáticas, investiga) quedan fuera del examen. Es una práctica muy extendida y, precisamente por eso, merece una mirada crítica: lo importante es el núcleo de la unidad y su coherencia interna, no el número de páginas consumidas por sesión.
+
 ### 4.2. Evaluación de la propia práctica y de la programación
 
 Los Departamentos didácticos evalúan al final de curso sus programaciones (adecuación de la secuencia y distribución temporal, validez de perfiles competenciales, tratamiento de temas transversales, pertinencia de medidas de atención a la diversidad y adaptaciones, valoración de estrategias e instrumentos, pertinencia de criterios de calificación, idoneidad de materiales, actividades complementarias y detección de mejoras) y los procesos de enseñanza (análisis de resultados, funcionamiento de órganos de coordinación, relaciones profesorado-alumnado, metodología y materiales, clima de aula, aprovechamiento de recursos, colaboración con familias y servicios de apoyo, propuestas de mejora).
 
 Vías concretas citadas en clase: **heteroevaluación** (encuestas a alumnado, jefe de departamento, equipo directivo, inspección), **autoevaluación** (el diario de clase como herramienta de reflexión), **evaluación por pares** (codocencia, programa «Mira y Actúa») y el seguimiento en reuniones de departamento. Como marco teórico se mencionan los **indicadores de idoneidad didáctica**, con dimensiones de afectividad, tratamiento del contenido (acoplamiento, participación, apropiación), contexto (centro, currículo), recursos (tiempo, materiales) e interacciones.
+
+**Evaluación de la propia programación (defensa del trabajo).** En la evaluación de la asignatura, la programación didáctica no se valora solo en su versión escrita: el equipo evaluador puede formular preguntas concretas sobre el trabajo presentado para verificar la **autoría** y la comprensión profunda de los contenidos. Las preguntas son **individualizadas** —cada persona debe poder defender sus decisiones, no solo reproducir lo entregado— y exigen justificar cada término, metodología o apartado, explicitar el sentido de la enseñanza y la coherencia entre competencias específicas, saberes, actividades, evaluación y criterios; no se admite emplear terminología sin poder fundamentarla ni inventar marcos o referencias inexistentes. Respecto al uso de **herramientas de inteligencia artificial**, lo decisivo no es si se han usado, sino si la persona es capaz de defender, revisar y corregir lo producido y responder por él.
 
 ---
 <!-- CANONICO_FIN: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-4 -->

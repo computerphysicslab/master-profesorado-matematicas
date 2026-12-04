@@ -196,7 +196,7 @@ Los dos elementos básicos del currículo son las **competencias** y los **saber
 
 - **Currículo estatal** → **Currículo autonómico** → **Proyecto curricular de centro** → **Adaptación curricular** → **Programación didáctica / de aula**.
 
-El modelo de Remillard y Heck (2014) distingue entre *currículo previsto* (sistema), *implementado* (aula) y *alcanzado* (estudiante), además del *evaluado*. La transcripción de 12 de noviembre insiste en que la programación se mueve siempre entre lo que la normativa prescribe y lo que finalmente se hace en el aula, y que el docente debe ser consciente de esa distancia.
+El modelo de Remillard y Heck (2014) distingue entre *currículo previsto* (sistema), *implementado* (aula) y *alcanzado* (estudiante), además del *evaluado*. La sesión de 12 de noviembre insiste en que la programación se mueve siempre entre lo que la normativa prescribe y lo que finalmente se hace en el aula, y que el docente debe ser consciente de esa distancia.
 
 ### 1.3. Normativa curricular vigente (marco de examen)
 
@@ -211,7 +211,7 @@ El modelo de Remillard y Heck (2014) distingue entre *currículo previsto* (sist
 - **Orden ECD/867/2024, de 25 de julio**, que modifica la **Orden ECD/1172/2022, de 2 de agosto** (currículo y evaluación de ESO).
 - **Orden ECD/886/2024, de 25 de julio**, que modifica la **Orden ECD/1173/2022, de 3 de agosto** (currículo y evaluación de Bachillerato).
 
-En la transcripción de 12 de octubre se aclara un matiz importante para la programación: en Aragón **sí se estructura la programación en unidades didácticas** (no en situaciones de aprendizaje, como ocurre en algunas interpretaciones de Andalucía), y cada unidad debe contener situaciones de aprendizaje. El concepto de «unidad didáctica» no aparece definido en la normativa; procede de la tradición de las oposiciones. Tampoco hay un número legal de unidades: en clase se trabaja con 8 (se sugiere «si se pudiera hacer a 6, también lo haría»), frente a las 10-12 que suelen pedir las convocatorias de oposición.
+En la sesión de 12 de octubre se aclara un matiz importante para la programación: en Aragón **sí se estructura la programación en unidades didácticas** (no en situaciones de aprendizaje, como ocurre en algunas interpretaciones de Andalucía), y cada unidad debe contener situaciones de aprendizaje. El concepto de «unidad didáctica» no aparece definido en la normativa; procede de la tradición de las oposiciones. Tampoco hay un número legal de unidades: en clase se trabaja con 8 (se sugiere «si se pudiera hacer a 6, también lo haría»), frente a las 10-12 que suelen pedir las convocatorias de oposición.
 
 **Asignaturas de Matemáticas** (diapositiva 01): en ESO, Matemáticas en 1.º, 2.º y 3.º; en 4.º, Matemáticas A y B (más la optativa «Matemáticas para la toma de decisiones»), con cursos de refuerzo y ámbitos de diversificación. En Bachillerato: Matemáticas I y II (Ciencias), Matemáticas Aplicadas a las Ciencias Sociales I y II, y Matemáticas Generales (modalidad General). Matemáticas A se desarrolla preferentemente mediante resolución de problemas, investigación y análisis de situaciones cotidianas; Matemáticas B profundiza además en procedimientos algebraicos, geométricos, analíticos y estadísticos.
 

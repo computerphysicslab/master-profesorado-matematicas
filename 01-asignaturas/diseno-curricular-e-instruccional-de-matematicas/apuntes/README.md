@@ -55,10 +55,10 @@ Ver [../README.md](../README.md).
 
 - **Génesis escolar / mirada epistemológica sobre la génesis de los objetos matemáticos**: el término no aparece en las fuentes primarias; solo se dispone del tratamiento indirecto de la génesis de los enteros y del racional en `03-los-curriculos-cambian.pdf` y en las clases de álgebra de Eva Cid.
 - **Desarrollo completo de la teoría de situaciones didácticas (Brousseau)** y de la Educación Matemática Realista (Freudenthal): se citan en `03-los-curriculos-cambian.pdf`, pero solo de forma sintética; profundizar con las lecturas de `/lecturas/` si se requiere para el examen.
-- **Transcripciones de 20 de octubre (`2026-10-20-curricular.txt`) y partes de `2026-10-27-Curricular-1-RP.txt`**: contienen largos tramos de trabajo en grupos con bajo contenido teórico; se ha extraído de ellas sobre todo el contexto de las tareas, no nuevos conceptos.
-- Se ha detectado que `2026-10-15-curriculum.txt` no es una transcripción literal sino unas notas organizadas de RP con algunos ejemplos numéricos que difieren de las diapositivas (p. ej., tiempos del puente); en caso de duda, prevalece lo que dice `06-enfoques-rp.pdf`.
-- `2026-10-29-curricular-4.txt` contiene una sesión de acción tutorial y orientación (niveles micro/meso/macro, POA, liderazgo) ajena a esta asignatura: no incorporar al canónico de Diseño curricular.
-- Contrastar con la bibliografía oficial las referencias incorporadas desde las transcripciones: QUASAR/Loucks-Horsley, Amplify (antes Desmos), Van Hiele y las cuatro prácticas de evaluación para aprender.
+- **Sesiones del 20 de octubre y partes de la del 27 de octubre (RP)**: contienen largos tramos de trabajo en grupos con bajo contenido teórico; se ha extraído de ellas sobre todo el contexto de las tareas, no nuevos conceptos.
+- Se ha detectado que el material del 15 de octubre no es un texto literal sino unas notas organizadas de RP con algunos ejemplos numéricos que difieren de las diapositivas (p. ej., tiempos del puente); en caso de duda, prevalece lo que dice `06-enfoques-rp.pdf`.
+- El material del 29 de octubre (cuarta parte) contiene una sesión de acción tutorial y orientación (niveles micro/meso/macro, POA, liderazgo) ajena a esta asignatura: no incorporar al canónico de Diseño curricular.
+- Contrastar con la bibliografía oficial las referencias incorporadas desde las sesiones: QUASAR/Loucks-Horsley, Amplify (antes Desmos), Van Hiele y las cuatro prácticas de evaluación para aprender.
 <!-- CANONICO_FIN: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-pendiente-de-incorporar -->
 
 <!-- CANONICO_INICIO: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-anexo-ideas-clave-para-el-examen -->
@@ -81,6 +81,9 @@ Ver [../README.md](../README.md).
 - La actividad matemática se analiza como praxeología: campo de problemas, técnica, tecnología y teoría (praxis y logos); una técnica sin tecnología queda automatizada y sin significado.
 - La razón de ser justifica la introducción de un objeto con sentido (enteros por álgebra, racionales por medida, derivada con varias razones); la transposición didáctica, la noosfera y la vigilancia epistemológica explican la distancia entre saber sabio, saber a enseñar y saber enseñado.
 - El modelo epistemológico de referencia reúne las cuestiones generatrices del objeto; en la negatividad su razón de ser es el cálculo algebraico y su aceptación exigió un álgebra abstracta independiente de la medida.
+- La teoría de la asignatura se organiza en once temas, no doce; las transparencias y los apuntes se publican en el campus y conviene estudiarlos sobre ese índice.
+- El reparto por páginas de un manual (cuatro o cinco sesiones por unidad según las horas semanales, cierre cada dos semanas) no es un diseño didáctico: lo evaluable es el núcleo de la unidad, no las secciones de activación previa ni las de ampliación (profundiza, laboratorio, taller, investiga).
+- El examen incluirá ejemplos de preguntas de desarrollo: conviene preparar la distinción entre saber sabio, saber a enseñar y saber enseñado, la aplicación del MER a una propuesta concreta y el análisis crítico de libros de texto.
 
 ---
 <!-- CANONICO_FIN: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-anexo-ideas-clave-para-el-examen -->

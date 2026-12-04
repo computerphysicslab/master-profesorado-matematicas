@@ -21,8 +21,8 @@ Respecto a los contenidos del programa, debe tenerse en cuenta que los bloques s
 
 > Fuente: `asignaturas/1erTrimestre/sociedad-familia-y-procesos-grupales/Pscologia-Social/sinteticos/sintetico-canonico-sociedad-familia-y-procesos-grupales-psicologia-social.md`
 
-- No hay diapositivas ni audios específicos de **interacción y comunicación**: proceden de sintéticos y de la guía; contrastar con material oficial. Sí hay audio de dinámicas (`2026-10-16-sociedad.txt`), aunque es una sesión práctica de diseño de escape room, no contenido teórico oficial.
-- `2026-10-21-sociedad-1.txt` se interrumpe en "expresión abierta y expresión sutil"; el resto se completó con la otra transcripción y `teoria-tema-3.pdf`.
+- No hay diapositivas ni sesiones específicas de **interacción y comunicación**: proceden de sintéticos y de la guía; contrastar con material oficial. La sesión del 16 de octubre sí aborda dinámicas, aunque es una sesión práctica de diseño de escape room, no contenido teórico oficial.
+- El tramo de la sesión del 21 de octubre que llega hasta "expresión abierta y expresión sutil" quedó incompleto; el resto se completó con la continuación de esa misma sesión y `teoria-tema-3.pdf`.
 - Atribuciones divergentes: funciones de roles (**Benne y Sheats** en diapositivas; **Bales** en el repaso), polarización (**Myers y Lamm** vs. **Isenberg y Lamm**) y liderazgo positivo (**Cameron** vs. **Luthans y Youssef**).
-- Confirmar con la profesora fechas y ponderaciones definitivas (los audios las dan como "a confirmar").
+- Confirmar con la profesora fechas y ponderaciones definitivas (las sesiones las dan como "a confirmar").
 <!-- CANONICO_FIN: sintetico-canonico-sociedad-familia-y-procesos-grupales-psicologia-social.md::sec-pendiente-de-incorporar -->

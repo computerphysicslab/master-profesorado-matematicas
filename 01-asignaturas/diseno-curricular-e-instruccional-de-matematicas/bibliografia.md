@@ -102,7 +102,11 @@ Consulta siempre [Educaragon – Normativa](https://educa.aragon.es/).
 
 > Fuente: `asignaturas/1erTrimestre/diseno-curricular-e-instruccional-de-matematicas/sinteticos/sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md`
 
-- Transcripción 2026-12-01 — comentarios adicionales sobre participación en foro, problemas, ejercicios, grupos heterogéneos y competencias (01 dic 2026).
+- Sesión de 2026-12-01 — comentarios adicionales sobre participación en foro, problemas, ejercicios, grupos heterogéneos y competencias (01 dic 2026).
+- Sesión de 2026-12-03 — repaso de transposición didáctica, vigilancia epistemológica y MER, criterios de diseño de unidades y orientaciones sobre el examen (03 dic 2026).
+- Sesión de 2026-12-03 — comentarios adicionales sobre gestión del aula, contrato didáctico y normas sociomatemáticas, gestión de la puesta en común, institucionalización, modelo epistemológico de referencia propositivo, praxeología y negativos (03 dic 2026).
+- Sesión de 2026-12-03 — comentarios adicionales sobre evaluación de la programación didáctica (autoría y uso de herramientas de inteligencia artificial, individualización, defensa y terminología), diferencias entre quehacer aritmético y algebraico y análisis curricular LOMLOE (03 dic 2026).
+- Sesión de 2026-12-03 — comentarios adicionales sobre validez sintáctica y semántica, signo menos unario, análisis de errores y estrategias de retroalimentación en la evaluación de la competencia matemática (03 dic 2026).
 
 **Materiales de clase (`slides/`, 13 PDF y 1 imagen):**
 
@@ -122,33 +126,7 @@ Consulta siempre [Educaragon – Normativa](https://educa.aragon.es/).
 
 **Material de práctica (`ejercicios/`):** `Práctica 7_24-25.pdf` y `tareas-clase-tema-10.docx` (fracción formada por la suma de numeradores y denominadores; significados de los signos y de las letras).
 
-**Transcripciones de audio (`audios/`, 23 archivos):**
-
-1. `2026-10-12-curricular1.txt`
-2. `2026-10-12-curricular2.txt`
-3. `2026-10-15-curriculum.txt`
-4. `2026-10-20-curricular-1.txt`
-5. `2026-10-20-curricular-2.txt`
-6. `2026-10-20-curricular.txt`
-7. `2026-10-27-Curricular-1-RP.txt`
-8. `2026-10-27-Curricular-2.txt`
-9. `2026-10-27-Curricular-3.txt`
-10. `2026-10-29-curricular-1.txt`
-11. `2026-10-29-curricular-2.txt`
-12. `2026-10-29-curricular-3.txt`
-13. `2026-11-03-curriculuar-1.txt`
-14. `2026-11-03-curriculuar-2.txt`
-15. `2026-11-05-curricular-1.txt`
-16. `2026-11-05-curricular-2.txt`
-17. `2026-11-05-curricular-3.txt`
-18. `2026-11-10-curricular1.txt`
-19. `2026-10-29-curricular-4.txt` (revisada; contenido de acción tutorial ajeno a este canónico)
-20. `2026-11-19-curricular-1.txt`
-21. `2026-11-19-curricular-2.txt`
-22. `2026-11-26-curricular-1.txt`
-23. `2026-11-26-curricular-2.txt`
-
-`2026-10-27-Curricular-1-RP.txt`, `2026-10-27-Curricular-2.txt` y `2026-10-27-Curricular-3.txt` son tres tomas complementarias de la misma sesión; la segunda se usó sobre todo para el apartado 6.4 y la tercera para DUA tareas de suelo bajo/techo alto. Los audios del 29 de octubre y del 3 y 5 de noviembre aportan las precisiones de evaluación del apartado 8.6. Las dos sesiones del 26 de noviembre sustentan el apartado 10.1 (razón de ser, praxeologías y análisis de propuestas).
+La sesión del 27 de octubre tiene tres partes complementarias: la segunda se usó sobre todo para el apartado 6.4 y la tercera para las tareas DUA de suelo bajo y techo alto. Las sesiones del 29 de octubre y del 3 y 5 de noviembre aportan las precisiones de evaluación del apartado 8.6. Las dos sesiones del 26 de noviembre sustentan el apartado 10.1 (razón de ser, praxeologías y análisis de propuestas). La sesión del 3 de diciembre repasa la transposición, la vigilancia epistemológica y el MER, precisa el diseño de unidades y añade las orientaciones de examen del anexo.
 
 Referencia secundaria consultada solo para confirmar la estructura temática (no usada como fuente de datos): apuntes de los temas 1, 2 y 3 y ampliaciones de `/sinteticos/`.
 <!-- CANONICO_FIN: sintetico-canonico-diseno-curricular-e-instruccional-de-matematicas.md::sec-fuentes-utilizadas -->
